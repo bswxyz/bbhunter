@@ -1,0 +1,29 @@
+# Sensitive data
+credentials/
+targets/
+cache/
+oob-logs/
+mcp-servers/.logs/
+mcp-servers/.pids/
+*.log
+
+# Node
+node_modules/
+
+# Config files with secrets
+otp/config.json
+mcp-servers/*/config.json
+mcp-servers/*/config.example.json
+
+# Session state
+loop/state.json
+memory/findings.jsonl
+memory/patterns.jsonl
+memory/sessions.jsonl
+metrics/submissions.jsonl
+metrics/model-performance.jsonl
+profiles.json
+evidence/test-target/
+
+# OS
+.DS_Store

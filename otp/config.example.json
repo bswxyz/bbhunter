@@ -1,0 +1,10 @@
+{
+  "host": "imap.gmail.com",
+  "port": 993,
+  "secure": true,
+  "auth": {
+    "user": "your-test-email@gmail.com",
+    "pass": "your-16-char-app-password"
+  },
+  "debug": false
+}
