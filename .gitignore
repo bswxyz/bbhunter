@@ -1,0 +1,96 @@
+# ============================================================================
+# BBHUNTER — Sensitive Data & Artifacts
+# ============================================================================
+
+# Credentials & Secrets
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret
+*.token
+.env
+.env.*
+service-account*.json
+gcp-*.json
+aws-*.json
+
+# Target Data (contains real project IDs, SA emails, tokens)
+targets/*/
+!targets/_shared/
+!targets/_templates/
+targets/_shared/MEMORY.md
+
+# Evidence Vault (real findings, PoCs)
+evidence/data/
+evidence/vault/
+evidence-vault/data/
+
+# OOB Logs (real SSRF callbacks)
+oob-logs/
+mcp-servers/oob-server/logs/
+
+# MCP Server Runtime
+mcp-servers/.pids/
+mcp-servers/.logs/
+*.pid
+
+# Memory Stores (real findings, sessions)
+memory/findings.jsonl
+memory/sessions.jsonl
+memory/INDEX.md
+metrics/submissions.jsonl
+metrics/model-performance.jsonl
+
+# State
+loop/state.json
+loop/*.state
+*.state.json
+
+# Cache
+cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Node
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# H1/Bugcrowd Configs (real API keys)
+mcp-servers/h1-bugcrowd/config.json
+h1-bugcrowd/config.json
+profiles.json
+
+# Personal Configs
+config.local.*
+*.local.json
+profiles.local.js
+
+# Logs
+*.log
+logs/
+
+# Playwright
+playwright-report/
+test-results/
+
+# ============================================================================
+# TEMPLATES ONLY — These files are scrubbed safe versions
+# ============================================================================
+# The real data lives at ~/targets/ (not in this repo)
+# Templates in targets/_templates/ and targets/_shared/ are safe to share
