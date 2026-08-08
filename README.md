@@ -191,6 +191,12 @@ bbhunter help             Full help
 
 <br>
 
+## Walkthrough
+
+New to BBHUNTER? The **[GUIDE.md](GUIDE.md)** runs through a complete engagement against `example.com` — every phase, every output file, how to triage results, how to feed JS bundles to an LLM, and how to go from recon to a validated finding. Start there.
+
+<br>
+
 ## Integration
 
 BBHUNTER plugs into the full hunting stack:
