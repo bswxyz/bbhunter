@@ -1,0 +1,4545 @@
+{
+  "generated": "2026-08-09T19:45:08.286Z",
+  "totalRaw": 1207,
+  "unique": 1200,
+  "classDistribution": {
+    "Other": 613,
+    "RCE": 208,
+    "Account Takeover": 61,
+    "SQL Injection": 55,
+    "XSS": 54,
+    "SSRF": 37,
+    "Auth Bypass": 32,
+    "IDOR / Access Control": 29,
+    "LFI / Path Traversal": 26,
+    "Info Disclosure": 18,
+    "Privilege Escalation": 18,
+    "File Upload": 11,
+    "HTTP Smuggling": 9,
+    "XXE": 9,
+    "Race Condition": 6,
+    "Open Redirect": 6,
+    "CSRF": 5,
+    "Business Logic": 2,
+    "SSTI": 1
+  },
+  "bountyBrackets": {
+    "$20K+": 18,
+    "$10K-$20K": 22,
+    "$5K-$10K": 30,
+    "$2.5K-$5K": 19,
+    "$1K-$2.5K": 52,
+    "<$1K": 26,
+    "none": 1033
+  },
+  "topParams": [
+    [
+      "code",
+      100
+    ],
+    [
+      "file",
+      83
+    ],
+    [
+      "path",
+      32
+    ],
+    [
+      "email",
+      25
+    ],
+    [
+      "password",
+      23
+    ],
+    [
+      "token",
+      20
+    ],
+    [
+      "url",
+      20
+    ],
+    [
+      "id",
+      14
+    ],
+    [
+      "page",
+      10
+    ],
+    [
+      "state",
+      10
+    ],
+    [
+      "type",
+      9
+    ],
+    [
+      "permission",
+      8
+    ],
+    [
+      "prototype",
+      7
+    ],
+    [
+      "username",
+      6
+    ],
+    [
+      "query",
+      5
+    ],
+    [
+      "filename",
+      4
+    ],
+    [
+      "order",
+      3
+    ],
+    [
+      "search",
+      3
+    ],
+    [
+      "scope",
+      3
+    ],
+    [
+      "format",
+      2
+    ],
+    [
+      "host",
+      2
+    ],
+    [
+      "name",
+      2
+    ],
+    [
+      "filter",
+      2
+    ],
+    [
+      "clientid",
+      2
+    ],
+    [
+      "via",
+      2
+    ],
+    [
+      "redirect_url",
+      2
+    ],
+    [
+      "encoding",
+      1
+    ],
+    [
+      "nonce",
+      1
+    ],
+    [
+      "host_",
+      1
+    ],
+    [
+      "action",
+      1
+    ],
+    [
+      "wizard",
+      1
+    ],
+    [
+      "role",
+      1
+    ],
+    [
+      "server",
+      1
+    ],
+    [
+      "return_url",
+      1
+    ],
+    [
+      "mail",
+      1
+    ],
+    [
+      "line",
+      1
+    ],
+    [
+      "member_id",
+      1
+    ],
+    [
+      "invite_code",
+      1
+    ],
+    [
+      "data",
+      1
+    ],
+    [
+      "user_id",
+      1
+    ]
+  ],
+  "topChains": [
+    [
+      "LFI / Path Traversal → RCE",
+      9
+    ],
+    [
+      "IDOR / Access Control → Account Takeover",
+      8
+    ],
+    [
+      "File Upload → RCE",
+      6
+    ],
+    [
+      "XXE → SSRF",
+      2
+    ],
+    [
+      "HTTP Smuggling → Account Takeover",
+      2
+    ],
+    [
+      "XSS → Account Takeover",
+      2
+    ],
+    [
+      "SSRF → RCE",
+      2
+    ],
+    [
+      "CSRF → Account Takeover",
+      2
+    ],
+    [
+      "SQL Injection → Info Disclosure",
+      1
+    ],
+    [
+      "SSTI → RCE",
+      1
+    ],
+    [
+      "Open Redirect → Account Takeover",
+      1
+    ],
+    [
+      "Auth Bypass → RCE",
+      1
+    ]
+  ],
+  "techVulnMapping": {
+    "Node.js": [
+      [
+        "Other",
+        46
+      ],
+      [
+        "RCE",
+        25
+      ],
+      [
+        "XSS",
+        5
+      ],
+      [
+        "LFI / Path Traversal",
+        3
+      ],
+      [
+        "HTTP Smuggling",
+        2
+      ],
+      [
+        "SQL Injection",
+        2
+      ],
+      [
+        "Race Condition",
+        2
+      ],
+      [
+        "SSRF",
+        1
+      ]
+    ],
+    "Jenkins/CI": [
+      [
+        "Other",
+        6
+      ],
+      [
+        "RCE",
+        2
+      ]
+    ],
+    "gRPC": [
+      [
+        "Other",
+        13
+      ],
+      [
+        "RCE",
+        1
+      ],
+      [
+        "SQL Injection",
+        1
+      ],
+      [
+        "LFI / Path Traversal",
+        1
+      ]
+    ],
+    "SAML": [
+      [
+        "Auth Bypass",
+        3
+      ],
+      [
+        "Other",
+        2
+      ],
+      [
+        "Privilege Escalation",
+        1
+      ]
+    ],
+    "Kubernetes/Docker": [
+      [
+        "Other",
+        4
+      ],
+      [
+        "RCE",
+        3
+      ],
+      [
+        "LFI / Path Traversal",
+        2
+      ],
+      [
+        "SSRF",
+        1
+      ]
+    ],
+    "Laravel/PHP": [
+      [
+        "Other",
+        12
+      ],
+      [
+        "RCE",
+        9
+      ],
+      [
+        "SQL Injection",
+        5
+      ],
+      [
+        "Account Takeover",
+        3
+      ],
+      [
+        "XSS",
+        3
+      ],
+      [
+        "Info Disclosure",
+        1
+      ],
+      [
+        "SSRF",
+        1
+      ],
+      [
+        "CSRF",
+        1
+      ]
+    ],
+    "Kafka": [
+      [
+        "RCE",
+        3
+      ],
+      [
+        "SQL Injection",
+        1
+      ]
+    ],
+    "Spring/Java": [
+      [
+        "RCE",
+        2
+      ],
+      [
+        "Other",
+        2
+      ],
+      [
+        "Account Takeover",
+        1
+      ],
+      [
+        "Auth Bypass",
+        1
+      ]
+    ],
+    "Postgres/MySQL": [
+      [
+        "Other",
+        2
+      ],
+      [
+        "RCE",
+        1
+      ],
+      [
+        "SQL Injection",
+        1
+      ]
+    ],
+    "AWS": [
+      [
+        "Other",
+        16
+      ],
+      [
+        "SSRF",
+        6
+      ],
+      [
+        "RCE",
+        3
+      ],
+      [
+        "Account Takeover",
+        1
+      ],
+      [
+        "IDOR / Access Control",
+        1
+      ],
+      [
+        "Privilege Escalation",
+        1
+      ]
+    ],
+    "GraphQL": [
+      [
+        "Other",
+        4
+      ],
+      [
+        "RCE",
+        1
+      ],
+      [
+        "SQL Injection",
+        1
+      ]
+    ],
+    "Android": [
+      [
+        "Other",
+        4
+      ],
+      [
+        "Account Takeover",
+        1
+      ],
+      [
+        "RCE",
+        1
+      ],
+      [
+        "Open Redirect",
+        1
+      ]
+    ],
+    "WebSocket": [
+      [
+        "Other",
+        2
+      ],
+      [
+        "Account Takeover",
+        1
+      ]
+    ],
+    "Rails/Ruby": [
+      [
+        "Other",
+        10
+      ],
+      [
+        "RCE",
+        2
+      ],
+      [
+        "IDOR / Access Control",
+        1
+      ],
+      [
+        "Privilege Escalation",
+        1
+      ]
+    ],
+    "JWT": [
+      [
+        "Auth Bypass",
+        2
+      ],
+      [
+        "Other",
+        1
+      ]
+    ],
+    "Elasticsearch": [
+      [
+        "RCE",
+        3
+      ],
+      [
+        "Other",
+        3
+      ],
+      [
+        "XXE",
+        1
+      ]
+    ],
+    "OAuth/OIDC": [
+      [
+        "Auth Bypass",
+        3
+      ],
+      [
+        "Other",
+        2
+      ],
+      [
+        "Account Takeover",
+        1
+      ],
+      [
+        "SQL Injection",
+        1
+      ],
+      [
+        "Open Redirect",
+        1
+      ]
+    ],
+    "iOS": [
+      [
+        "Other",
+        3
+      ]
+    ],
+    "React": [
+      [
+        "XSS",
+        2
+      ],
+      [
+        "RCE",
+        1
+      ]
+    ],
+    "MongoDB": [
+      [
+        "Other",
+        1
+      ],
+      [
+        "Account Takeover",
+        1
+      ]
+    ],
+    "Django/Python": [
+      [
+        "Other",
+        2
+      ],
+      [
+        "SQL Injection",
+        2
+      ],
+      [
+        "RCE",
+        1
+      ]
+    ],
+    "GCP": [
+      [
+        "SSRF",
+        1
+      ]
+    ]
+  },
+  "bypassByClass": {
+    "SSRF": {
+      "total": 37,
+      "bypass": 2,
+      "rate": "5.4%"
+    },
+    "Other": {
+      "total": 613,
+      "bypass": 29,
+      "rate": "4.7%"
+    },
+    "HTTP Smuggling": {
+      "total": 9,
+      "bypass": 0,
+      "rate": "0.0%"
+    },
+    "Account Takeover": {
+      "total": 61,
+      "bypass": 4,
+      "rate": "6.6%"
+    },
+    "CSRF": {
+      "total": 5,
+      "bypass": 0,
+      "rate": "0.0%"
+    },
+    "RCE": {
+      "total": 208,
+      "bypass": 4,
+      "rate": "1.9%"
+    },
+    "Info Disclosure": {
+      "total": 18,
+      "bypass": 0,
+      "rate": "0.0%"
+    },
+    "File Upload": {
+      "total": 11,
+      "bypass": 0,
+      "rate": "0.0%"
+    },
+    "LFI / Path Traversal": {
+      "total": 26,
+      "bypass": 0,
+      "rate": "0.0%"
+    },
+    "Privilege Escalation": {
+      "total": 18,
+      "bypass": 3,
+      "rate": "16.7%"
+    },
+    "XXE": {
+      "total": 9,
+      "bypass": 0,
+      "rate": "0.0%"
+    },
+    "SQL Injection": {
+      "total": 55,
+      "bypass": 0,
+      "rate": "0.0%"
+    },
+    "IDOR / Access Control": {
+      "total": 29,
+      "bypass": 5,
+      "rate": "17.2%"
+    },
+    "XSS": {
+      "total": 54,
+      "bypass": 3,
+      "rate": "5.6%"
+    },
+    "Auth Bypass": {
+      "total": 32,
+      "bypass": 26,
+      "rate": "81.3%"
+    },
+    "Race Condition": {
+      "total": 6,
+      "bypass": 0,
+      "rate": "0.0%"
+    },
+    "Open Redirect": {
+      "total": 6,
+      "bypass": 1,
+      "rate": "16.7%"
+    },
+    "SSTI": {
+      "total": 1,
+      "bypass": 0,
+      "rate": "0.0%"
+    },
+    "Business Logic": {
+      "total": 2,
+      "bypass": 0,
+      "rate": "0.0%"
+    }
+  },
+  "authByClass": {
+    "SSRF": {
+      "unauthenticated": 2,
+      "authenticated": 0,
+      "unknown": 35
+    },
+    "Other": {
+      "unauthenticated": 25,
+      "authenticated": 5,
+      "unknown": 583
+    },
+    "HTTP Smuggling": {
+      "unauthenticated": 0,
+      "authenticated": 0,
+      "unknown": 9
+    },
+    "Account Takeover": {
+      "unauthenticated": 1,
+      "authenticated": 0,
+      "unknown": 60
+    },
+    "CSRF": {
+      "unauthenticated": 0,
+      "authenticated": 0,
+      "unknown": 5
+    },
+    "RCE": {
+      "unauthenticated": 10,
+      "authenticated": 2,
+      "unknown": 196
+    },
+    "Info Disclosure": {
+      "unauthenticated": 0,
+      "authenticated": 0,
+      "unknown": 18
+    },
+    "File Upload": {
+      "unauthenticated": 1,
+      "authenticated": 0,
+      "unknown": 10
+    },
+    "LFI / Path Traversal": {
+      "unauthenticated": 3,
+      "authenticated": 0,
+      "unknown": 23
+    },
+    "Privilege Escalation": {
+      "unauthenticated": 1,
+      "authenticated": 0,
+      "unknown": 17
+    },
+    "XXE": {
+      "unauthenticated": 0,
+      "authenticated": 0,
+      "unknown": 9
+    },
+    "SQL Injection": {
+      "unauthenticated": 1,
+      "authenticated": 0,
+      "unknown": 54
+    },
+    "IDOR / Access Control": {
+      "unauthenticated": 0,
+      "authenticated": 0,
+      "unknown": 29
+    },
+    "XSS": {
+      "unauthenticated": 1,
+      "authenticated": 0,
+      "unknown": 53
+    },
+    "Auth Bypass": {
+      "unauthenticated": 1,
+      "authenticated": 1,
+      "unknown": 30
+    },
+    "Race Condition": {
+      "unauthenticated": 0,
+      "authenticated": 0,
+      "unknown": 6
+    },
+    "Open Redirect": {
+      "unauthenticated": 0,
+      "authenticated": 0,
+      "unknown": 6
+    },
+    "SSTI": {
+      "unauthenticated": 0,
+      "authenticated": 0,
+      "unknown": 1
+    },
+    "Business Logic": {
+      "unauthenticated": 0,
+      "authenticated": 0,
+      "unknown": 2
+    }
+  },
+  "topPrograms": [
+    {
+      "team": "gitlab",
+      "name": "GitLab",
+      "reports": 33,
+      "totalBounty": 353520,
+      "topClasses": [
+        [
+          "Other",
+          16
+        ],
+        [
+          "RCE",
+          9
+        ],
+        [
+          "LFI / Path Traversal",
+          3
+        ],
+        [
+          "XSS",
+          1
+        ],
+        [
+          "SSRF",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "valve",
+      "name": "Valve",
+      "reports": 25,
+      "totalBounty": 128250,
+      "topClasses": [
+        [
+          "RCE",
+          17
+        ],
+        [
+          "Other",
+          5
+        ],
+        [
+          "SQL Injection",
+          2
+        ],
+        [
+          "XSS",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "shopify",
+      "name": "Shopify",
+      "reports": 12,
+      "totalBounty": 69850,
+      "topClasses": [
+        [
+          "Other",
+          5
+        ],
+        [
+          "Privilege Escalation",
+          3
+        ],
+        [
+          "Info Disclosure",
+          1
+        ],
+        [
+          "Account Takeover",
+          1
+        ],
+        [
+          "XSS",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "uber",
+      "name": "Uber",
+      "reports": 16,
+      "totalBounty": 63499,
+      "topClasses": [
+        [
+          "XSS",
+          7
+        ],
+        [
+          "Other",
+          3
+        ],
+        [
+          "RCE",
+          2
+        ],
+        [
+          "Account Takeover",
+          1
+        ],
+        [
+          "Auth Bypass",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "security",
+      "name": "HackerOne",
+      "reports": 16,
+      "totalBounty": 57000,
+      "topClasses": [
+        [
+          "Other",
+          13
+        ],
+        [
+          "IDOR / Access Control",
+          1
+        ],
+        [
+          "SSRF",
+          1
+        ],
+        [
+          "SQL Injection",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "line",
+      "name": "LY Corporation",
+      "reports": 7,
+      "totalBounty": 30000,
+      "topClasses": [
+        [
+          "Other",
+          2
+        ],
+        [
+          "RCE",
+          1
+        ],
+        [
+          "Account Takeover",
+          1
+        ],
+        [
+          "Auth Bypass",
+          1
+        ],
+        [
+          "Open Redirect",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "paypal",
+      "name": "PayPal",
+      "reports": 1,
+      "totalBounty": 30000,
+      "topClasses": [
+        [
+          "RCE",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "ibb",
+      "name": "Internet Bug Bounty",
+      "reports": 35,
+      "totalBounty": 27000,
+      "topClasses": [
+        [
+          "Other",
+          25
+        ],
+        [
+          "RCE",
+          7
+        ],
+        [
+          "HTTP Smuggling",
+          2
+        ],
+        [
+          "LFI / Path Traversal",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "tiktok",
+      "name": "TikTok",
+      "reports": 5,
+      "totalBounty": 27000,
+      "topClasses": [
+        [
+          "Account Takeover",
+          2
+        ],
+        [
+          "RCE",
+          2
+        ],
+        [
+          "Other",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "cloudflare",
+      "name": "Cloudflare Public Bug Bounty",
+      "reports": 5,
+      "totalBounty": 25900,
+      "topClasses": [
+        [
+          "Other",
+          3
+        ],
+        [
+          "HTTP Smuggling",
+          2
+        ]
+      ]
+    },
+    {
+      "team": "elastic",
+      "name": "Elastic",
+      "reports": 6,
+      "totalBounty": 25000,
+      "topClasses": [
+        [
+          "RCE",
+          3
+        ],
+        [
+          "Other",
+          2
+        ],
+        [
+          "XXE",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "snapchat",
+      "name": "Snapchat",
+      "reports": 4,
+      "totalBounty": 25000,
+      "topClasses": [
+        [
+          "Other",
+          2
+        ],
+        [
+          "Auth Bypass",
+          1
+        ],
+        [
+          "RCE",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "mozilla",
+      "name": "Mozilla",
+      "reports": 9,
+      "totalBounty": 23000,
+      "topClasses": [
+        [
+          "Other",
+          6
+        ],
+        [
+          "RCE",
+          2
+        ],
+        [
+          "SQL Injection",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "eternal",
+      "name": "Eternal",
+      "reports": 16,
+      "totalBounty": 22250,
+      "topClasses": [
+        [
+          "Account Takeover",
+          6
+        ],
+        [
+          "Other",
+          6
+        ],
+        [
+          "SQL Injection",
+          3
+        ],
+        [
+          "RCE",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "x",
+      "name": "X / xAI",
+      "reports": 14,
+      "totalBounty": 21420,
+      "topClasses": [
+        [
+          "Other",
+          6
+        ],
+        [
+          "XSS",
+          4
+        ],
+        [
+          "IDOR / Access Control",
+          1
+        ],
+        [
+          "Info Disclosure",
+          1
+        ],
+        [
+          "Open Redirect",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "aiven_ltd",
+      "name": "Aiven Ltd",
+      "reports": 4,
+      "totalBounty": 21000,
+      "topClasses": [
+        [
+          "RCE",
+          4
+        ]
+      ]
+    },
+    {
+      "team": "basecamp",
+      "name": "Basecamp",
+      "reports": 8,
+      "totalBounty": 18124,
+      "topClasses": [
+        [
+          "XSS",
+          3
+        ],
+        [
+          "HTTP Smuggling",
+          2
+        ],
+        [
+          "RCE",
+          2
+        ],
+        [
+          "Other",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "shopify-scripts",
+      "name": "shopify-scripts",
+      "reports": 7,
+      "totalBounty": 18000,
+      "topClasses": [
+        [
+          "Other",
+          5
+        ],
+        [
+          "RCE",
+          2
+        ]
+      ]
+    },
+    {
+      "team": "playstation",
+      "name": "PlayStation",
+      "reports": 1,
+      "totalBounty": 15000,
+      "topClasses": [
+        [
+          "RCE",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "coinbase",
+      "name": "Coinbase",
+      "reports": 3,
+      "totalBounty": 10000,
+      "topClasses": [
+        [
+          "Other",
+          2
+        ],
+        [
+          "Business Logic",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "slack",
+      "name": "Slack",
+      "reports": 8,
+      "totalBounty": 9000,
+      "topClasses": [
+        [
+          "Other",
+          4
+        ],
+        [
+          "SSRF",
+          2
+        ],
+        [
+          "RCE",
+          1
+        ],
+        [
+          "Account Takeover",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "deptofdefense",
+      "name": "U.S. Dept Of Defense",
+      "reports": 174,
+      "totalBounty": 8000,
+      "topClasses": [
+        [
+          "Other",
+          72
+        ],
+        [
+          "RCE",
+          47
+        ],
+        [
+          "Account Takeover",
+          10
+        ],
+        [
+          "Info Disclosure",
+          8
+        ],
+        [
+          "SQL Injection",
+          7
+        ]
+      ]
+    },
+    {
+      "team": "lark_technologies",
+      "name": "Lark Technologies",
+      "reports": 4,
+      "totalBounty": 8000,
+      "topClasses": [
+        [
+          "SSRF",
+          2
+        ],
+        [
+          "Other",
+          1
+        ],
+        [
+          "XSS",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "chaturbate",
+      "name": "Chaturbate",
+      "reports": 1,
+      "totalBounty": 8000,
+      "topClasses": [
+        [
+          "Account Takeover",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "indrive",
+      "name": "inDrive",
+      "reports": 3,
+      "totalBounty": 7634,
+      "topClasses": [
+        [
+          "Other",
+          2
+        ],
+        [
+          "SQL Injection",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "grab",
+      "name": "Grab",
+      "reports": 3,
+      "totalBounty": 5750,
+      "topClasses": [
+        [
+          "Other",
+          2
+        ],
+        [
+          "XSS",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "cosmos",
+      "name": "Cosmos",
+      "reports": 2,
+      "totalBounty": 5000,
+      "topClasses": [
+        [
+          "Race Condition",
+          1
+        ],
+        [
+          "Other",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "portswigger",
+      "name": "PortSwigger Web Security",
+      "reports": 3,
+      "totalBounty": 5000,
+      "topClasses": [
+        [
+          "Other",
+          2
+        ],
+        [
+          "Open Redirect",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "brave",
+      "name": "Brave Software",
+      "reports": 9,
+      "totalBounty": 4450,
+      "topClasses": [
+        [
+          "Other",
+          8
+        ],
+        [
+          "XSS",
+          1
+        ]
+      ]
+    },
+    {
+      "team": "mapbox",
+      "name": "Mapbox",
+      "reports": 2,
+      "totalBounty": 4000,
+      "topClasses": [
+        [
+          "Auth Bypass",
+          1
+        ],
+        [
+          "RCE",
+          1
+        ]
+      ]
+    }
+  ],
+  "programSiblings": {
+    "gitlab": [
+      [
+        "deptofdefense",
+        0.9839447394264063
+      ],
+      [
+        "nodejs-ecosystem",
+        0.975306475103045
+      ],
+      [
+        "shopify-scripts",
+        0.9713450213017527
+      ],
+      [
+        "yelp",
+        0.9621023987294833
+      ],
+      [
+        "mozilla",
+        0.9586329529540142
+      ],
+      [
+        "8x8-bounty",
+        0.9582769267256039
+      ],
+      [
+        "nextcloud",
+        0.955258527151328
+      ],
+      [
+        "ibb",
+        0.9545473390570155
+      ]
+    ],
+    "nodejs": [
+      [
+        "curl",
+        0.9887813221471355
+      ],
+      [
+        "nintendo",
+        0.9881156481033024
+      ],
+      [
+        "acronis",
+        0.984085741002167
+      ],
+      [
+        "ibb",
+        0.9838954790671719
+      ],
+      [
+        "pushwoosh",
+        0.9809315165489616
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.9809315165489616
+      ],
+      [
+        "monero",
+        0.9809315165489616
+      ],
+      [
+        "torproject",
+        0.9809315165489616
+      ]
+    ],
+    "stripo": [
+      [
+        "rockstargames",
+        0.769800358919501
+      ],
+      [
+        "lichess",
+        0.769800358919501
+      ],
+      [
+        "lark_technologies",
+        0.6804138174397717
+      ],
+      [
+        "slack",
+        0.6396021490668312
+      ],
+      [
+        "rocket_chat",
+        0.5800418934273981
+      ],
+      [
+        "enjin",
+        0.5773502691896258
+      ],
+      [
+        "makerdao_bbp",
+        0.5773502691896256
+      ],
+      [
+        "duckduckgo",
+        0.5443310539518174
+      ]
+    ],
+    "ibb": [
+      [
+        "acronis",
+        0.995919944789241
+      ],
+      [
+        "yelp",
+        0.9951280436554455
+      ],
+      [
+        "nintendo",
+        0.9934645394252895
+      ],
+      [
+        "shopify-scripts",
+        0.9905602907980702
+      ],
+      [
+        "nodejs",
+        0.9838954790671719
+      ],
+      [
+        "mozilla",
+        0.982917421174488
+      ],
+      [
+        "aws_vdp",
+        0.9794384538107053
+      ],
+      [
+        "curl",
+        0.9721692052127918
+      ]
+    ],
+    "deptofdefense": [
+      [
+        "gitlab",
+        0.9839447394264066
+      ],
+      [
+        "nodejs-ecosystem",
+        0.9735071805370924
+      ],
+      [
+        "nextcloud",
+        0.9602877998453208
+      ],
+      [
+        "shopify-scripts",
+        0.9581428661657146
+      ],
+      [
+        "8x8-bounty",
+        0.9579200413522196
+      ],
+      [
+        "mtn_group",
+        0.9463959362710065
+      ],
+      [
+        "mozilla",
+        0.9460382524490613
+      ],
+      [
+        "yelp",
+        0.9452118659085931
+      ]
+    ],
+    "mtn_group": [
+      [
+        "deptofdefense",
+        0.9463959362710066
+      ],
+      [
+        "mozilla",
+        0.9429545704926438
+      ],
+      [
+        "gitlab",
+        0.9399742105307509
+      ],
+      [
+        "nextcloud",
+        0.9386862066153673
+      ],
+      [
+        "shopify-scripts",
+        0.9249912996393832
+      ],
+      [
+        "yelp",
+        0.9228464496438467
+      ],
+      [
+        "8x8-bounty",
+        0.9223466416188687
+      ],
+      [
+        "ibb",
+        0.9191227540907159
+      ]
+    ],
+    "starbucks": [
+      [
+        "deptofdefense",
+        0.9386401278098372
+      ],
+      [
+        "nodejs-ecosystem",
+        0.9167681046076439
+      ],
+      [
+        "gitlab",
+        0.9122752949768844
+      ],
+      [
+        "8x8-bounty",
+        0.9104654680003259
+      ],
+      [
+        "mtn_group",
+        0.8599652937545552
+      ],
+      [
+        "nextcloud",
+        0.8584852380936833
+      ],
+      [
+        "elastic",
+        0.8583950752789522
+      ],
+      [
+        "shopify-scripts",
+        0.85202864568461
+      ]
+    ],
+    "eternal": [
+      [
+        "mars",
+        0.9444501377615283
+      ],
+      [
+        "mtn_group",
+        0.8056798984683214
+      ],
+      [
+        "upchieve",
+        0.7730206825239258
+      ],
+      [
+        "ibm",
+        0.7676752626192299
+      ],
+      [
+        "linkedin",
+        0.7650920556760059
+      ],
+      [
+        "indrive",
+        0.7407971974871922
+      ],
+      [
+        "gsa_bbp",
+        0.7407971974871922
+      ],
+      [
+        "tiktok",
+        0.7362101738323102
+      ]
+    ],
+    "h1-ctf": [
+      [
+        "pushwoosh",
+        0.9966409620433528
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.9966409620433528
+      ],
+      [
+        "monero",
+        0.9966409620433528
+      ],
+      [
+        "torproject",
+        0.9966409620433528
+      ],
+      [
+        "ratelimited",
+        0.9966409620433528
+      ],
+      [
+        "coinmate",
+        0.9966409620433528
+      ],
+      [
+        "curl",
+        0.9956705340297909
+      ],
+      [
+        "security",
+        0.989910912026696
+      ]
+    ],
+    "nodejs-ecosystem": [
+      [
+        "gitlab",
+        0.975306475103045
+      ],
+      [
+        "deptofdefense",
+        0.9735071805370924
+      ],
+      [
+        "8x8-bounty",
+        0.9536147752049536
+      ],
+      [
+        "nextcloud",
+        0.9314664372886526
+      ],
+      [
+        "shopify-scripts",
+        0.9312088498784789
+      ],
+      [
+        "starbucks",
+        0.9167681046076438
+      ],
+      [
+        "yelp",
+        0.9118301292871578
+      ],
+      [
+        "mozilla",
+        0.9104311884856359
+      ]
+    ],
+    "slack": [
+      [
+        "makerdao_bbp",
+        0.9231861823449954
+      ],
+      [
+        "aws_vdp",
+        0.9068792127632301
+      ],
+      [
+        "acronis",
+        0.8790490729915325
+      ],
+      [
+        "nintendo",
+        0.8780541105074453
+      ],
+      [
+        "security",
+        0.8778457198291794
+      ],
+      [
+        "curl",
+        0.8769935431792256
+      ],
+      [
+        "yelp",
+        0.8764598212022146
+      ],
+      [
+        "ibb",
+        0.8754625042407604
+      ]
+    ],
+    "shopify": [
+      [
+        "aws_vdp",
+        0.8311744456933425
+      ],
+      [
+        "reddit",
+        0.8267401579471308
+      ],
+      [
+        "paragonie",
+        0.8262339491328653
+      ],
+      [
+        "owox",
+        0.8262339491328653
+      ],
+      [
+        "brave",
+        0.824964727500172
+      ],
+      [
+        "h1-ctf",
+        0.823273823895576
+      ],
+      [
+        "ui",
+        0.8133415647238502
+      ],
+      [
+        "curl",
+        0.8126427696800094
+      ]
+    ],
+    "curl": [
+      [
+        "pushwoosh",
+        0.9978205567988625
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.9978205567988625
+      ],
+      [
+        "monero",
+        0.9978205567988625
+      ],
+      [
+        "torproject",
+        0.9978205567988625
+      ],
+      [
+        "ratelimited",
+        0.9978205567988625
+      ],
+      [
+        "coinmate",
+        0.9978205567988625
+      ],
+      [
+        "h1-ctf",
+        0.9956705340297909
+      ],
+      [
+        "security",
+        0.9914094289597754
+      ]
+    ],
+    "makerdao_bbp": [
+      [
+        "mozilla",
+        0.9467531164008037
+      ],
+      [
+        "slack",
+        0.9231861823449954
+      ],
+      [
+        "aws_vdp",
+        0.9209401941068135
+      ],
+      [
+        "yelp",
+        0.9128709291752768
+      ],
+      [
+        "shopify-scripts",
+        0.9112956546121256
+      ],
+      [
+        "acronis",
+        0.9101820546182061
+      ],
+      [
+        "gitlab",
+        0.9090919882580143
+      ],
+      [
+        "deptofdefense",
+        0.9087879555169369
+      ]
+    ],
+    "nextcloud": [
+      [
+        "snapchat",
+        0.9741763740941048
+      ],
+      [
+        "shopify-scripts",
+        0.966791393412913
+      ],
+      [
+        "mozilla",
+        0.9655471014740774
+      ],
+      [
+        "8x8-bounty",
+        0.9634060724866754
+      ],
+      [
+        "yelp",
+        0.9603920767980494
+      ],
+      [
+        "deptofdefense",
+        0.9602877998453208
+      ],
+      [
+        "gitlab",
+        0.955258527151328
+      ],
+      [
+        "ibb",
+        0.9490530670034022
+      ]
+    ],
+    "8x8-bounty": [
+      [
+        "nextcloud",
+        0.9634060724866755
+      ],
+      [
+        "gitlab",
+        0.9582769267256039
+      ],
+      [
+        "deptofdefense",
+        0.9579200413522196
+      ],
+      [
+        "nodejs-ecosystem",
+        0.9536147752049536
+      ],
+      [
+        "snapchat",
+        0.9258200997725516
+      ],
+      [
+        "mtn_group",
+        0.9223466416188686
+      ],
+      [
+        "mozilla",
+        0.9149360709564806
+      ],
+      [
+        "shopify-scripts",
+        0.9124211282466753
+      ]
+    ],
+    "central-security-project": [
+      [
+        "aiven_ltd",
+        0.9701425001453318
+      ],
+      [
+        "valve",
+        0.9233983846653119
+      ],
+      [
+        "wordpress",
+        0.7921180343813394
+      ],
+      [
+        "duckduckgo",
+        0.7921180343813394
+      ],
+      [
+        "elastic",
+        0.7778444682625972
+      ],
+      [
+        "rocket_chat",
+        0.6565105081251361
+      ],
+      [
+        "tiktok",
+        0.6467616667635545
+      ],
+      [
+        "nodejs-ecosystem",
+        0.6157248323923166
+      ]
+    ],
+    "valve": [
+      [
+        "aiven_ltd",
+        0.9518172686249522
+      ],
+      [
+        "central-security-project",
+        0.9233983846653119
+      ],
+      [
+        "elastic",
+        0.9127891636747165
+      ],
+      [
+        "wordpress",
+        0.8457280936326148
+      ],
+      [
+        "nodejs-ecosystem",
+        0.8230071575005606
+      ],
+      [
+        "duckduckgo",
+        0.7771555455002406
+      ],
+      [
+        "8x8-bounty",
+        0.7724110941351349
+      ],
+      [
+        "starbucks",
+        0.7514216850439777
+      ]
+    ],
+    "rocket_chat": [
+      [
+        "valve",
+        0.7415378727896599
+      ],
+      [
+        "tiktok",
+        0.7411646416016753
+      ],
+      [
+        "lichess",
+        0.7255892438417317
+      ],
+      [
+        "nodejs-ecosystem",
+        0.7180961001637441
+      ],
+      [
+        "elastic",
+        0.6976022255938824
+      ],
+      [
+        "deptofdefense",
+        0.695480948403754
+      ],
+      [
+        "8x8-bounty",
+        0.6942448904797761
+      ],
+      [
+        "aiven_ltd",
+        0.6767155423319644
+      ]
+    ],
+    "lark_technologies": [
+      [
+        "rockstargames",
+        0.7071067811865476
+      ],
+      [
+        "lichess",
+        0.7071067811865476
+      ],
+      [
+        "slack",
+        0.6963106238227914
+      ],
+      [
+        "stripo",
+        0.6804138174397717
+      ],
+      [
+        "uber",
+        0.6030226891555273
+      ],
+      [
+        "makerdao_bbp",
+        0.5892556509887895
+      ],
+      [
+        "grab",
+        0.5477225575051662
+      ],
+      [
+        "x",
+        0.5455447255899809
+      ]
+    ],
+    "tiktok": [
+      [
+        "automattic",
+        0.7427813527082073
+      ],
+      [
+        "rocket_chat",
+        0.7411646416016753
+      ],
+      [
+        "eternal",
+        0.7362101738323101
+      ],
+      [
+        "valve",
+        0.7278602642426105
+      ],
+      [
+        "elastic",
+        0.7126966450997982
+      ],
+      [
+        "deptofdefense",
+        0.7046364516985036
+      ],
+      [
+        "nodejs-ecosystem",
+        0.6895230548879449
+      ],
+      [
+        "starbucks",
+        0.6882472016116852
+      ]
+    ],
+    "upchieve": [
+      [
+        "eternal",
+        0.7730206825239256
+      ],
+      [
+        "khanacademy",
+        0.7035264706814485
+      ],
+      [
+        "automattic",
+        0.6808829066491902
+      ],
+      [
+        "mars",
+        0.6681531047810608
+      ],
+      [
+        "line",
+        0.6666666666666667
+      ],
+      [
+        "linkedin",
+        0.5773502691896258
+      ],
+      [
+        "ibm",
+        0.5698028822981898
+      ],
+      [
+        "tiktok",
+        0.5555555555555555
+      ]
+    ],
+    "acronis": [
+      [
+        "nintendo",
+        0.9988681377244375
+      ],
+      [
+        "yelp",
+        0.9970544855015816
+      ],
+      [
+        "ibb",
+        0.9959199447892408
+      ],
+      [
+        "shopify-scripts",
+        0.990830168044299
+      ],
+      [
+        "mozilla",
+        0.9848202248021409
+      ],
+      [
+        "aws_vdp",
+        0.9847657621877042
+      ],
+      [
+        "nodejs",
+        0.984085741002167
+      ],
+      [
+        "curl",
+        0.9803754272415676
+      ]
+    ],
+    "aiven_ltd": [
+      [
+        "central-security-project",
+        0.9701425001453318
+      ],
+      [
+        "valve",
+        0.9518172686249522
+      ],
+      [
+        "wordpress",
+        0.8164965809277261
+      ],
+      [
+        "duckduckgo",
+        0.8164965809277261
+      ],
+      [
+        "elastic",
+        0.8017837257372732
+      ],
+      [
+        "rocket_chat",
+        0.6767155423319644
+      ],
+      [
+        "tiktok",
+        0.6666666666666666
+      ],
+      [
+        "nodejs-ecosystem",
+        0.6268391408072227
+      ]
+    ],
+    "cloudflare": [
+      [
+        "nodejs",
+        0.8656500756801236
+      ],
+      [
+        "ibb",
+        0.8408538712573239
+      ],
+      [
+        "curl",
+        0.8358847579671088
+      ],
+      [
+        "pushwoosh",
+        0.8320502943378436
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.8320502943378436
+      ],
+      [
+        "monero",
+        0.8320502943378436
+      ],
+      [
+        "torproject",
+        0.8320502943378436
+      ],
+      [
+        "ratelimited",
+        0.8320502943378436
+      ]
+    ],
+    "brave": [
+      [
+        "reddit",
+        0.9991680531005773
+      ],
+      [
+        "pushwoosh",
+        0.9922778767136676
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.9922778767136676
+      ],
+      [
+        "monero",
+        0.9922778767136676
+      ],
+      [
+        "torproject",
+        0.9922778767136676
+      ],
+      [
+        "ratelimited",
+        0.9922778767136676
+      ],
+      [
+        "coinmate",
+        0.9922778767136676
+      ],
+      [
+        "curl",
+        0.9901152634416248
+      ]
+    ],
+    "adobe": [
+      [
+        "h1-5411-ctf",
+        0.9622504486493764
+      ],
+      [
+        "shopify-scripts",
+        0.9097176522946843
+      ],
+      [
+        "yelp",
+        0.903696114115064
+      ],
+      [
+        "deptofdefense",
+        0.895478370536391
+      ],
+      [
+        "gitlab",
+        0.8934179489628385
+      ],
+      [
+        "ibb",
+        0.8930264935123005
+      ],
+      [
+        "mozilla",
+        0.8926073982886734
+      ],
+      [
+        "acronis",
+        0.8911327886790069
+      ]
+    ],
+    "ibm": [
+      [
+        "mtn_group",
+        0.8830327487941985
+      ],
+      [
+        "informatica",
+        0.8801207214296817
+      ],
+      [
+        "8x8-bounty",
+        0.8399244598951986
+      ],
+      [
+        "mars",
+        0.8375742428256122
+      ],
+      [
+        "sony",
+        0.8238858408710994
+      ],
+      [
+        "deptofdefense",
+        0.8043029361105147
+      ],
+      [
+        "makerdao_bbp",
+        0.7895420339517226
+      ],
+      [
+        "nodejs-ecosystem",
+        0.7857844481724078
+      ]
+    ],
+    "reddit": [
+      [
+        "brave",
+        0.9991680531005773
+      ],
+      [
+        "pushwoosh",
+        0.9863939238321437
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.9863939238321437
+      ],
+      [
+        "monero",
+        0.9863939238321437
+      ],
+      [
+        "torproject",
+        0.9863939238321437
+      ],
+      [
+        "ratelimited",
+        0.9863939238321437
+      ],
+      [
+        "coinmate",
+        0.9863939238321437
+      ],
+      [
+        "curl",
+        0.9842441343012046
+      ]
+    ],
+    "security": [
+      [
+        "curl",
+        0.9914094289597754
+      ],
+      [
+        "pushwoosh",
+        0.9912407071619304
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.9912407071619304
+      ],
+      [
+        "monero",
+        0.9912407071619304
+      ],
+      [
+        "torproject",
+        0.9912407071619304
+      ],
+      [
+        "ratelimited",
+        0.9912407071619304
+      ],
+      [
+        "coinmate",
+        0.9912407071619304
+      ],
+      [
+        "h1-ctf",
+        0.989910912026696
+      ]
+    ],
+    "nintendo": [
+      [
+        "acronis",
+        0.9988681377244375
+      ],
+      [
+        "ibb",
+        0.9934645394252892
+      ],
+      [
+        "yelp",
+        0.9922778767136675
+      ],
+      [
+        "curl",
+        0.9884276737204873
+      ],
+      [
+        "nodejs",
+        0.9881156481033024
+      ],
+      [
+        "aws_vdp",
+        0.9858816444292035
+      ],
+      [
+        "shopify-scripts",
+        0.9832820049844601
+      ],
+      [
+        "pushwoosh",
+        0.9805806756909202
+      ]
+    ],
+    "automattic": [
+      [
+        "tiktok",
+        0.7427813527082073
+      ],
+      [
+        "eternal",
+        0.7177316852956792
+      ],
+      [
+        "upchieve",
+        0.6808829066491902
+      ],
+      [
+        "django",
+        0.6643638388299198
+      ],
+      [
+        "ibm",
+        0.6560203813202515
+      ],
+      [
+        "sony",
+        0.6233022919309994
+      ],
+      [
+        "mars",
+        0.5707354170332849
+      ],
+      [
+        "informatica",
+        0.533629876772056
+      ]
+    ],
+    "gsa_vdp": [
+      [
+        "paragonie",
+        0.9761870601839525
+      ],
+      [
+        "owox",
+        0.9761870601839525
+      ],
+      [
+        "github",
+        0.956182887467515
+      ],
+      [
+        "snapchat",
+        0.9128709291752768
+      ],
+      [
+        "nodejs",
+        0.8973120895672247
+      ],
+      [
+        "curl",
+        0.8970312960953927
+      ],
+      [
+        "pushwoosh",
+        0.8944271909999159
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.8944271909999159
+      ]
+    ],
+    "uber": [
+      [
+        "revive_adserver",
+        0.8328681569952675
+      ],
+      [
+        "basecamp",
+        0.8123623944599232
+      ],
+      [
+        "x",
+        0.8059908263257168
+      ],
+      [
+        "vkcom",
+        0.7945521577046601
+      ],
+      [
+        "linkedin",
+        0.7817359599705714
+      ],
+      [
+        "khanacademy",
+        0.7422696190252055
+      ],
+      [
+        "grab",
+        0.7156264473321343
+      ],
+      [
+        "ok",
+        0.6617241025372944
+      ]
+    ],
+    "yelp": [
+      [
+        "shopify-scripts",
+        0.9982743731749959
+      ],
+      [
+        "acronis",
+        0.9970544855015816
+      ],
+      [
+        "ibb",
+        0.9951280436554453
+      ],
+      [
+        "nintendo",
+        0.9922778767136675
+      ],
+      [
+        "mozilla",
+        0.9877295966495895
+      ],
+      [
+        "aws_vdp",
+        0.9782685448251889
+      ],
+      [
+        "nodejs",
+        0.9728930438396044
+      ],
+      [
+        "h1-5411-ctf",
+        0.9689627902499087
+      ]
+    ],
+    "khanacademy": [
+      [
+        "linkedin",
+        0.8703882797784893
+      ],
+      [
+        "uber",
+        0.7422696190252054
+      ],
+      [
+        "upchieve",
+        0.7035264706814485
+      ],
+      [
+        "x",
+        0.6446583712203042
+      ],
+      [
+        "eternal",
+        0.5993344423908241
+      ],
+      [
+        "revive_adserver",
+        0.5700285021376781
+      ],
+      [
+        "vkcom",
+        0.5449492609130661
+      ],
+      [
+        "grab",
+        0.5393598899705937
+      ]
+    ],
+    "semrush": [
+      [
+        "singlestore",
+        0.6681531047810608
+      ],
+      [
+        "rockstargames",
+        0.6546536707079772
+      ],
+      [
+        "enjin",
+        0.6546536707079772
+      ],
+      [
+        "adobe",
+        0.6172133998483678
+      ],
+      [
+        "mtn_group",
+        0.608558608903171
+      ],
+      [
+        "elastic",
+        0.6060915267313265
+      ],
+      [
+        "revive_adserver",
+        0.5641330608334509
+      ],
+      [
+        "ibm",
+        0.5599496399301324
+      ]
+    ],
+    "informatica": [
+      [
+        "sony",
+        0.8811039019443195
+      ],
+      [
+        "ibm",
+        0.8801207214296817
+      ],
+      [
+        "django",
+        0.8032193289024989
+      ],
+      [
+        "indrive",
+        0.8032193289024988
+      ],
+      [
+        "gsa_bbp",
+        0.8032193289024988
+      ],
+      [
+        "makerdao_bbp",
+        0.7777137710478188
+      ],
+      [
+        "mars",
+        0.7680245771797108
+      ],
+      [
+        "8x8-bounty",
+        0.7467286566323436
+      ]
+    ],
+    "indrive": [
+      [
+        "gsa_bbp",
+        1
+      ],
+      [
+        "security",
+        0.9206923582851392
+      ],
+      [
+        "mozilla",
+        0.9079593845004515
+      ],
+      [
+        "makerdao_bbp",
+        0.9036961141150637
+      ],
+      [
+        "mars",
+        0.8964214570007951
+      ],
+      [
+        "pushwoosh",
+        0.8944271909999159
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.8944271909999159
+      ],
+      [
+        "monero",
+        0.8944271909999159
+      ]
+    ],
+    "linkedin": [
+      [
+        "khanacademy",
+        0.8703882797784893
+      ],
+      [
+        "uber",
+        0.7817359599705715
+      ],
+      [
+        "grab",
+        0.7745966692414834
+      ],
+      [
+        "x",
+        0.7715167498104595
+      ],
+      [
+        "eternal",
+        0.7650920556760059
+      ],
+      [
+        "revive_adserver",
+        0.7468304865078539
+      ],
+      [
+        "vkcom",
+        0.7453559924999298
+      ],
+      [
+        "mars",
+        0.6943650748294136
+      ]
+    ],
+    "paragonie": [
+      [
+        "owox",
+        0.9999999999999999
+      ],
+      [
+        "gsa_vdp",
+        0.9761870601839525
+      ],
+      [
+        "curl",
+        0.970497589183718
+      ],
+      [
+        "pushwoosh",
+        0.9701425001453318
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.9701425001453318
+      ],
+      [
+        "monero",
+        0.9701425001453318
+      ],
+      [
+        "torproject",
+        0.9701425001453318
+      ],
+      [
+        "ratelimited",
+        0.9701425001453318
+      ]
+    ],
+    "wordpress": [
+      [
+        "valve",
+        0.8457280936326148
+      ],
+      [
+        "aiven_ltd",
+        0.8164965809277261
+      ],
+      [
+        "central-security-project",
+        0.7921180343813394
+      ],
+      [
+        "sony",
+        0.7378647873726218
+      ],
+      [
+        "django",
+        0.7302967433402215
+      ],
+      [
+        "basecamp",
+        0.6735753140545635
+      ],
+      [
+        "rocket_chat",
+        0.6709364822692796
+      ],
+      [
+        "duckduckgo",
+        0.6666666666666667
+      ]
+    ],
+    "pushwoosh": [
+      [
+        "twitter-algorithmic-bias",
+        1
+      ],
+      [
+        "monero",
+        1
+      ],
+      [
+        "torproject",
+        1
+      ],
+      [
+        "ratelimited",
+        1
+      ],
+      [
+        "coinmate",
+        1
+      ],
+      [
+        "curl",
+        0.9978205567988625
+      ],
+      [
+        "h1-ctf",
+        0.9966409620433528
+      ],
+      [
+        "brave",
+        0.9922778767136676
+      ]
+    ],
+    "owox": [
+      [
+        "paragonie",
+        0.9999999999999999
+      ],
+      [
+        "gsa_vdp",
+        0.9761870601839525
+      ],
+      [
+        "curl",
+        0.970497589183718
+      ],
+      [
+        "pushwoosh",
+        0.9701425001453318
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.9701425001453318
+      ],
+      [
+        "monero",
+        0.9701425001453318
+      ],
+      [
+        "torproject",
+        0.9701425001453318
+      ],
+      [
+        "ratelimited",
+        0.9701425001453318
+      ]
+    ],
+    "shopify-scripts": [
+      [
+        "yelp",
+        0.9982743731749959
+      ],
+      [
+        "acronis",
+        0.990830168044299
+      ],
+      [
+        "ibb",
+        0.99056029079807
+      ],
+      [
+        "mozilla",
+        0.9860251439617606
+      ],
+      [
+        "nintendo",
+        0.9832820049844601
+      ],
+      [
+        "gitlab",
+        0.9713450213017527
+      ],
+      [
+        "aws_vdp",
+        0.9693996800117237
+      ],
+      [
+        "nextcloud",
+        0.966791393412913
+      ]
+    ],
+    "sony": [
+      [
+        "django",
+        0.9237604307034011
+      ],
+      [
+        "informatica",
+        0.8811039019443195
+      ],
+      [
+        "ibm",
+        0.8238858408710995
+      ],
+      [
+        "wordpress",
+        0.7378647873726218
+      ],
+      [
+        "makerdao_bbp",
+        0.6708203932499368
+      ],
+      [
+        "valve",
+        0.650536311179483
+      ],
+      [
+        "8x8-bounty",
+        0.6343350474165463
+      ],
+      [
+        "automattic",
+        0.6233022919309994
+      ]
+    ],
+    "mars": [
+      [
+        "eternal",
+        0.9444501377615283
+      ],
+      [
+        "indrive",
+        0.8964214570007951
+      ],
+      [
+        "gsa_bbp",
+        0.8964214570007951
+      ],
+      [
+        "mtn_group",
+        0.8942502693898375
+      ],
+      [
+        "mozilla",
+        0.8556534679079242
+      ],
+      [
+        "makerdao_bbp",
+        0.8486684247915054
+      ],
+      [
+        "ibm",
+        0.8375742428256122
+      ],
+      [
+        "h1-ctf",
+        0.8306335499709272
+      ]
+    ],
+    "line": [
+      [
+        "snapchat",
+        0.8164965809277259
+      ],
+      [
+        "shopify",
+        0.8111071056538127
+      ],
+      [
+        "nextcloud",
+        0.7954116786684059
+      ],
+      [
+        "mtn_group",
+        0.7882755485017164
+      ],
+      [
+        "deptofdefense",
+        0.787980548135961
+      ],
+      [
+        "gitlab",
+        0.7650567348465274
+      ],
+      [
+        "8x8-bounty",
+        0.7559289460184544
+      ],
+      [
+        "gsa_vdp",
+        0.7453559924999299
+      ]
+    ],
+    "x": [
+      [
+        "grab",
+        0.9561828874675149
+      ],
+      [
+        "revive_adserver",
+        0.9440688069762266
+      ],
+      [
+        "vkcom",
+        0.931588505112178
+      ],
+      [
+        "reddit",
+        0.8787495503274936
+      ],
+      [
+        "brave",
+        0.8618916073713345
+      ],
+      [
+        "aws_vdp",
+        0.8138692631928628
+      ],
+      [
+        "nintendo",
+        0.8124207484594868
+      ],
+      [
+        "nodejs",
+        0.8103281056084595
+      ]
+    ],
+    "elastic": [
+      [
+        "valve",
+        0.9127891636747165
+      ],
+      [
+        "nodejs-ecosystem",
+        0.9046609591578592
+      ],
+      [
+        "adobe",
+        0.8728715609439697
+      ],
+      [
+        "deptofdefense",
+        0.8717486739032527
+      ],
+      [
+        "8x8-bounty",
+        0.8586296628693791
+      ],
+      [
+        "starbucks",
+        0.8583950752789521
+      ],
+      [
+        "gitlab",
+        0.8416556352714621
+      ],
+      [
+        "nextcloud",
+        0.8116794499134279
+      ]
+    ],
+    "basecamp": [
+      [
+        "uber",
+        0.8123623944599232
+      ],
+      [
+        "revive_adserver",
+        0.6801442932392822
+      ],
+      [
+        "wordpress",
+        0.6735753140545635
+      ],
+      [
+        "vkcom",
+        0.6694386813952029
+      ],
+      [
+        "x",
+        0.6299407883487119
+      ],
+      [
+        "rocket_chat",
+        0.5924411367547082
+      ],
+      [
+        "nodejs-ecosystem",
+        0.5836022394509495
+      ],
+      [
+        "valve",
+        0.5542653077254271
+      ]
+    ],
+    "twitter-algorithmic-bias": [
+      [
+        "pushwoosh",
+        1
+      ],
+      [
+        "monero",
+        1
+      ],
+      [
+        "torproject",
+        1
+      ],
+      [
+        "ratelimited",
+        1
+      ],
+      [
+        "coinmate",
+        1
+      ],
+      [
+        "curl",
+        0.9978205567988625
+      ],
+      [
+        "h1-ctf",
+        0.9966409620433528
+      ],
+      [
+        "brave",
+        0.9922778767136676
+      ]
+    ],
+    "monero": [
+      [
+        "pushwoosh",
+        1
+      ],
+      [
+        "twitter-algorithmic-bias",
+        1
+      ],
+      [
+        "torproject",
+        1
+      ],
+      [
+        "ratelimited",
+        1
+      ],
+      [
+        "coinmate",
+        1
+      ],
+      [
+        "curl",
+        0.9978205567988625
+      ],
+      [
+        "h1-ctf",
+        0.9966409620433528
+      ],
+      [
+        "brave",
+        0.9922778767136676
+      ]
+    ],
+    "ui": [
+      [
+        "shopify",
+        0.8133415647238503
+      ],
+      [
+        "singlestore",
+        0.722185380728474
+      ],
+      [
+        "line",
+        0.6808829066491902
+      ],
+      [
+        "aws_vdp",
+        0.6462664533411491
+      ],
+      [
+        "gitlab",
+        0.6442594529042237
+      ],
+      [
+        "mozilla",
+        0.6090155300940285
+      ],
+      [
+        "deptofdefense",
+        0.6078086904311141
+      ],
+      [
+        "mtn_group",
+        0.5979741735042475
+      ]
+    ],
+    "mozilla": [
+      [
+        "yelp",
+        0.9877295966495895
+      ],
+      [
+        "shopify-scripts",
+        0.9860251439617606
+      ],
+      [
+        "acronis",
+        0.9848202248021409
+      ],
+      [
+        "ibb",
+        0.9829174211744878
+      ],
+      [
+        "nintendo",
+        0.9801022269307019
+      ],
+      [
+        "aws_vdp",
+        0.9662647951951647
+      ],
+      [
+        "nextcloud",
+        0.9655471014740774
+      ],
+      [
+        "nodejs",
+        0.9609552537748842
+      ]
+    ],
+    "grab": [
+      [
+        "x",
+        0.9561828874675149
+      ],
+      [
+        "reddit",
+        0.9557790087219502
+      ],
+      [
+        "brave",
+        0.9429903335828893
+      ],
+      [
+        "vkcom",
+        0.9237604307034011
+      ],
+      [
+        "pushwoosh",
+        0.8944271909999159
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.8944271909999159
+      ],
+      [
+        "monero",
+        0.8944271909999159
+      ],
+      [
+        "torproject",
+        0.8944271909999159
+      ]
+    ],
+    "torproject": [
+      [
+        "pushwoosh",
+        1
+      ],
+      [
+        "twitter-algorithmic-bias",
+        1
+      ],
+      [
+        "monero",
+        1
+      ],
+      [
+        "ratelimited",
+        1
+      ],
+      [
+        "coinmate",
+        1
+      ],
+      [
+        "curl",
+        0.9978205567988625
+      ],
+      [
+        "h1-ctf",
+        0.9966409620433528
+      ],
+      [
+        "brave",
+        0.9922778767136676
+      ]
+    ],
+    "github": [
+      [
+        "gsa_vdp",
+        0.956182887467515
+      ],
+      [
+        "paragonie",
+        0.9074852129730301
+      ],
+      [
+        "owox",
+        0.9074852129730301
+      ],
+      [
+        "snapchat",
+        0.8728715609439697
+      ],
+      [
+        "nodejs",
+        0.8222446953968192
+      ],
+      [
+        "security",
+        0.8151391459392225
+      ],
+      [
+        "nextcloud",
+        0.8116794499134279
+      ],
+      [
+        "curl",
+        0.8054787073457143
+      ]
+    ],
+    "aws_vdp": [
+      [
+        "nintendo",
+        0.9858816444292035
+      ],
+      [
+        "acronis",
+        0.9847657621877042
+      ],
+      [
+        "ibb",
+        0.979438453810705
+      ],
+      [
+        "nodejs",
+        0.9784755449942336
+      ],
+      [
+        "yelp",
+        0.9782685448251889
+      ],
+      [
+        "curl",
+        0.9774256479437553
+      ],
+      [
+        "security",
+        0.973011154287648
+      ],
+      [
+        "shopify-scripts",
+        0.9693996800117237
+      ]
+    ],
+    "vkcom": [
+      [
+        "x",
+        0.931588505112178
+      ],
+      [
+        "revive_adserver",
+        0.9249029919696742
+      ],
+      [
+        "grab",
+        0.9237604307034011
+      ],
+      [
+        "reddit",
+        0.8489527199560177
+      ],
+      [
+        "brave",
+        0.832666399786453
+      ],
+      [
+        "nodejs-ecosystem",
+        0.8254307680530951
+      ],
+      [
+        "yelp",
+        0.8164965809277258
+      ],
+      [
+        "shopify-scripts",
+        0.815087612525153
+      ]
+    ],
+    "gsa_bbp": [
+      [
+        "indrive",
+        1
+      ],
+      [
+        "security",
+        0.9206923582851392
+      ],
+      [
+        "mozilla",
+        0.9079593845004515
+      ],
+      [
+        "makerdao_bbp",
+        0.9036961141150637
+      ],
+      [
+        "mars",
+        0.8964214570007951
+      ],
+      [
+        "pushwoosh",
+        0.8944271909999159
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.8944271909999159
+      ],
+      [
+        "monero",
+        0.8944271909999159
+      ]
+    ],
+    "rockstargames": [
+      [
+        "stripo",
+        0.769800358919501
+      ],
+      [
+        "slack",
+        0.7385489458759964
+      ],
+      [
+        "lark_technologies",
+        0.7071067811865476
+      ],
+      [
+        "aws_vdp",
+        0.6697746866231372
+      ],
+      [
+        "enjin",
+        0.6666666666666666
+      ],
+      [
+        "lichess",
+        0.6666666666666666
+      ],
+      [
+        "makerdao_bbp",
+        0.6666666666666665
+      ],
+      [
+        "security",
+        0.6603381797442178
+      ]
+    ],
+    "ok": [
+      [
+        "uber",
+        0.6617241025372944
+      ],
+      [
+        "revive_adserver",
+        0.6607826143039303
+      ],
+      [
+        "vkcom",
+        0.6531972647421808
+      ],
+      [
+        "x",
+        0.5916079783099615
+      ],
+      [
+        "ui",
+        0.5872202195147035
+      ],
+      [
+        "grab",
+        0.565685424949238
+      ],
+      [
+        "linkedin",
+        0.5477225575051661
+      ],
+      [
+        "basecamp",
+        0.521749194749951
+      ]
+    ],
+    "enjin": [
+      [
+        "rockstargames",
+        0.6666666666666666
+      ],
+      [
+        "semrush",
+        0.6546536707079772
+      ],
+      [
+        "github",
+        0.6172133998483678
+      ],
+      [
+        "security",
+        0.6163156344279367
+      ],
+      [
+        "aws_vdp",
+        0.6139601294045424
+      ],
+      [
+        "singlestore",
+        0.6123724356957945
+      ],
+      [
+        "mtn_group",
+        0.610042538462833
+      ],
+      [
+        "nodejs",
+        0.5920838512786822
+      ]
+    ],
+    "snapchat": [
+      [
+        "nextcloud",
+        0.9741763740941048
+      ],
+      [
+        "8x8-bounty",
+        0.9258200997725515
+      ],
+      [
+        "gsa_vdp",
+        0.9128709291752768
+      ],
+      [
+        "shopify-scripts",
+        0.9097176522946843
+      ],
+      [
+        "deptofdefense",
+        0.9047579391429856
+      ],
+      [
+        "yelp",
+        0.903696114115064
+      ],
+      [
+        "gitlab",
+        0.8934179489628385
+      ],
+      [
+        "ibb",
+        0.8930264935123005
+      ]
+    ],
+    "ratelimited": [
+      [
+        "pushwoosh",
+        1
+      ],
+      [
+        "twitter-algorithmic-bias",
+        1
+      ],
+      [
+        "monero",
+        1
+      ],
+      [
+        "torproject",
+        1
+      ],
+      [
+        "coinmate",
+        1
+      ],
+      [
+        "curl",
+        0.9978205567988625
+      ],
+      [
+        "h1-ctf",
+        0.9966409620433528
+      ],
+      [
+        "brave",
+        0.9922778767136676
+      ]
+    ],
+    "semmle": [
+      [
+        "gitlab",
+        0.5251509076289175
+      ],
+      [
+        "starbucks",
+        0.512989176042577
+      ],
+      [
+        "8x8-bounty",
+        0.50709255283711
+      ]
+    ],
+    "duckduckgo": [
+      [
+        "aiven_ltd",
+        0.8164965809277261
+      ],
+      [
+        "central-security-project",
+        0.7921180343813394
+      ],
+      [
+        "valve",
+        0.7771555455002406
+      ],
+      [
+        "elastic",
+        0.7637626158259736
+      ],
+      [
+        "lichess",
+        0.7071067811865476
+      ],
+      [
+        "rocket_chat",
+        0.6709364822692796
+      ],
+      [
+        "wordpress",
+        0.6666666666666667
+      ],
+      [
+        "stripo",
+        0.5443310539518174
+      ]
+    ],
+    "revive_adserver": [
+      [
+        "x",
+        0.9440688069762269
+      ],
+      [
+        "vkcom",
+        0.9249029919696742
+      ],
+      [
+        "grab",
+        0.8899883189799696
+      ],
+      [
+        "uber",
+        0.8328681569952675
+      ],
+      [
+        "mtn_group",
+        0.7860323453751359
+      ],
+      [
+        "reddit",
+        0.7851989107281139
+      ],
+      [
+        "brave",
+        0.7651988775233439
+      ],
+      [
+        "nodejs-ecosystem",
+        0.7484739088589549
+      ]
+    ],
+    "coinmate": [
+      [
+        "pushwoosh",
+        1
+      ],
+      [
+        "twitter-algorithmic-bias",
+        1
+      ],
+      [
+        "monero",
+        1
+      ],
+      [
+        "torproject",
+        1
+      ],
+      [
+        "ratelimited",
+        1
+      ],
+      [
+        "curl",
+        0.9978205567988625
+      ],
+      [
+        "h1-ctf",
+        0.9966409620433528
+      ],
+      [
+        "brave",
+        0.9922778767136676
+      ]
+    ],
+    "portswigger": [
+      [
+        "pushwoosh",
+        0.8944271909999159
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.8944271909999159
+      ],
+      [
+        "monero",
+        0.8944271909999159
+      ],
+      [
+        "torproject",
+        0.8944271909999159
+      ],
+      [
+        "ratelimited",
+        0.8944271909999159
+      ],
+      [
+        "coinmate",
+        0.8944271909999159
+      ],
+      [
+        "curl",
+        0.8924778377395785
+      ],
+      [
+        "h1-ctf",
+        0.8914227761158898
+      ]
+    ],
+    "singlestore": [
+      [
+        "aws_vdp",
+        0.820303112429596
+      ],
+      [
+        "mtn_group",
+        0.8005140753354223
+      ],
+      [
+        "gitlab",
+        0.792593923901217
+      ],
+      [
+        "deptofdefense",
+        0.7915797017229526
+      ],
+      [
+        "nodejs",
+        0.7882083263992894
+      ],
+      [
+        "shopify-scripts",
+        0.7878385971583354
+      ],
+      [
+        "yelp",
+        0.7826237921249265
+      ],
+      [
+        "ibb",
+        0.7733836296341913
+      ]
+    ],
+    "coinbase": [
+      [
+        "pushwoosh",
+        0.8944271909999159
+      ],
+      [
+        "twitter-algorithmic-bias",
+        0.8944271909999159
+      ],
+      [
+        "monero",
+        0.8944271909999159
+      ],
+      [
+        "torproject",
+        0.8944271909999159
+      ],
+      [
+        "ratelimited",
+        0.8944271909999159
+      ],
+      [
+        "coinmate",
+        0.8944271909999159
+      ],
+      [
+        "curl",
+        0.8924778377395785
+      ],
+      [
+        "h1-ctf",
+        0.8914227761158898
+      ]
+    ],
+    "lichess": [
+      [
+        "slack",
+        0.8616404368553291
+      ],
+      [
+        "makerdao_bbp",
+        0.8333333333333333
+      ],
+      [
+        "deptofdefense",
+        0.8267673819143253
+      ],
+      [
+        "nodejs-ecosystem",
+        0.8142879300381985
+      ],
+      [
+        "gitlab",
+        0.8012336167697754
+      ],
+      [
+        "elastic",
+        0.7715167498104597
+      ],
+      [
+        "stripo",
+        0.769800358919501
+      ],
+      [
+        "8x8-bounty",
+        0.7637626158259734
+      ]
+    ],
+    "django": [
+      [
+        "sony",
+        0.9237604307034011
+      ],
+      [
+        "informatica",
+        0.8032193289024989
+      ],
+      [
+        "wordpress",
+        0.7302967433402215
+      ],
+      [
+        "ibm",
+        0.7135060680126758
+      ],
+      [
+        "automattic",
+        0.6643638388299198
+      ],
+      [
+        "valve",
+        0.5258222401279411
+      ]
+    ],
+    "h1-5411-ctf": [
+      [
+        "acronis",
+        0.9718253158075498
+      ],
+      [
+        "nintendo",
+        0.9707253433941511
+      ],
+      [
+        "yelp",
+        0.9689627902499087
+      ],
+      [
+        "ibb",
+        0.9678602148638416
+      ],
+      [
+        "shopify-scripts",
+        0.9629138409712986
+      ],
+      [
+        "adobe",
+        0.9622504486493764
+      ],
+      [
+        "mozilla",
+        0.9570732259820032
+      ],
+      [
+        "aws_vdp",
+        0.9570202978345285
+      ]
+    ]
+  },
+  "classExamples": {
+    "SSRF": [
+      {
+        "title": "Server Side Request Forgery (SSRF) via Analytics Reports",
+        "team": "HackerOne",
+        "bounty": 25000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/2262382",
+        "disclosed": "2023-12-08",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "Full read SSRF via Lark Docs `import as docs` feature ",
+        "team": "Lark Technologies",
+        "bounty": 5000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1409727",
+        "disclosed": "2022-01-28",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "SSRF in Functional Administrative Support Tool pdf generator (████) [HtUS]",
+        "team": "U.S. Dept Of Defense",
+        "bounty": 4000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1628209",
+        "disclosed": "2022-09-14",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "SSRF via Office file thumbnails",
+        "team": "Slack",
+        "bounty": 4000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/671935",
+        "disclosed": "2022-07-05",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "file"
+        ]
+      },
+      {
+        "title": "TURN server allows TCP and UDP proxying to internal network, localhost and meta-data services",
+        "team": "Slack",
+        "bounty": 3500,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/333419",
+        "disclosed": "2020-03-12",
+        "chains": [],
+        "tech": [],
+        "params": []
+      }
+    ],
+    "Other": [
+      {
+        "title": "[Pre-Submission][H1-4420-2019] API access to Phabricator on code.uberinternal.com from leaked certificate in git repo",
+        "team": "Uber",
+        "bounty": 39999,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/591813",
+        "disclosed": "2021-02-25",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "code"
+        ]
+      },
+      {
+        "title": "Remote Command Execution via Github import",
+        "team": "GitLab",
+        "bounty": 33510,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1679624",
+        "disclosed": "2022-10-06",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "Disclosing  PolicyPageAssetGroup in Private Programs via /graphql `gid://hackerone/PolicyPageAssetGroupsIndex::PolicyPageAssetGroup/{id}`",
+        "team": "HackerOne",
+        "bounty": 25000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1618347",
+        "disclosed": "2025-01-21",
+        "chains": [],
+        "tech": [
+          "GraphQL"
+        ],
+        "params": [
+          "id"
+        ]
+      },
+      {
+        "title": "Steal private objects of other projects via project import",
+        "team": "GitLab",
+        "bounty": 20000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/743953",
+        "disclosed": "2022-06-07",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "Private objects exposed through project import",
+        "team": "GitLab",
+        "bounty": 20000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/767770",
+        "disclosed": "2022-06-07",
+        "chains": [],
+        "tech": [],
+        "params": []
+      }
+    ],
+    "HTTP Smuggling": [
+      {
+        "title": "HTTP Request Smuggling via HTTP/2",
+        "team": "Basecamp",
+        "bounty": 7500,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1211724",
+        "disclosed": "2021-08-27",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "HTTP Request Smuggling in Transform Rules using hexadecimal escape sequences in the concat() function",
+        "team": "Cloudflare Public Bug Bounty",
+        "bounty": 6000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1478633",
+        "disclosed": "2022-05-16",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "HTTP request smuggling with Origin Rules using newlines in the host_header action parameter",
+        "team": "Cloudflare Public Bug Bounty",
+        "bounty": 3100,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1575912",
+        "disclosed": "2022-06-27",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "host_",
+          "action"
+        ]
+      }
+    ],
+    "Account Takeover": [
+      {
+        "title": "Account Takeover via Password Reset without user interactions",
+        "team": "GitLab",
+        "bounty": 35000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/2293343",
+        "disclosed": "2025-02-26",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "password"
+        ]
+      },
+      {
+        "title": "Account Takeover via Authentication Bypass in TikTok Account Recovery",
+        "team": "TikTok",
+        "bounty": 12000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/2443228",
+        "disclosed": "2024-07-13",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "password reset token leaking allowed for ATO of an Uber account",
+        "team": "Uber",
+        "bounty": 10000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/173551",
+        "disclosed": "2017-05-17",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "password",
+          "token"
+        ]
+      },
+      {
+        "title": "Account Takeover via billing",
+        "team": "Chaturbate",
+        "bounty": 8000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/394329",
+        "disclosed": "2018-09-19",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "Spring Actuator endpoints publicly available, leading to account takeover",
+        "team": "LY Corporation",
+        "bounty": 5000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/862589",
+        "disclosed": "2020-08-04",
+        "chains": [],
+        "tech": [
+          "Spring/Java"
+        ],
+        "params": []
+      }
+    ],
+    "CSRF": [],
+    "RCE": [
+      {
+        "title": "RCE via the DecompressedArchiveSizeValidator and Project BulkImports (behind feature flag)",
+        "team": "GitLab",
+        "bounty": 33510,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1609965",
+        "disclosed": "2022-09-13",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "RCE via npm misconfig -- installing internal libraries from the public registry",
+        "team": "PayPal",
+        "bounty": 30000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/925585",
+        "disclosed": "2021-02-09",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "Exposed Kubernetes API - RCE/Exposed Creds",
+        "team": "Snapchat",
+        "bounty": 25000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/455645",
+        "disclosed": "2021-07-29",
+        "chains": [],
+        "tech": [
+          "Kubernetes/Docker"
+        ],
+        "params": []
+      },
+      {
+        "title": "Potential pre-auth RCE on Twitter VPN",
+        "team": "X / xAI",
+        "bounty": 20160,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/591295",
+        "disclosed": "2019-08-10",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "RCE via unsafe inline Kramdown options when rendering certain Wiki pages",
+        "team": "GitLab",
+        "bounty": 20000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1125425",
+        "disclosed": "2021-04-20",
+        "chains": [],
+        "tech": [],
+        "params": []
+      }
+    ],
+    "Info Disclosure": [
+      {
+        "title": "Github access token exposure",
+        "team": "Shopify",
+        "bounty": 50000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1087489",
+        "disclosed": "2021-07-26",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "token"
+        ]
+      }
+    ],
+    "File Upload": [],
+    "LFI / Path Traversal": [
+      {
+        "title": "Arbitrary file read  via the bulk imports UploadsPipeline",
+        "team": "GitLab",
+        "bounty": 29000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1439593",
+        "disclosed": "2022-03-21",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "file"
+        ]
+      },
+      {
+        "title": "Arbitrary file read via the UploadsRewriter when moving and issue",
+        "team": "GitLab",
+        "bounty": 20000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/827052",
+        "disclosed": "2020-04-27",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "file"
+        ]
+      },
+      {
+        "title": "Arbitrary file read during project import",
+        "team": "GitLab",
+        "bounty": 16000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1132378",
+        "disclosed": "2021-05-24",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "file"
+        ]
+      },
+      {
+        "title": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49",
+        "team": "Internet Bug Bounty",
+        "bounty": 4000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1394916",
+        "disclosed": "2021-11-09",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "path",
+          "file"
+        ]
+      },
+      {
+        "title": "Worker container escape lead to arbitrary file reading in host machine",
+        "team": "Semmle",
+        "bounty": 2000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/694181",
+        "disclosed": "2019-10-16",
+        "chains": [],
+        "tech": [
+          "Kubernetes/Docker"
+        ],
+        "params": [
+          "file"
+        ]
+      }
+    ],
+    "Privilege Escalation": [],
+    "XXE": [],
+    "SQL Injection": [
+      {
+        "title": "SQL Injection in report_xml.php through countryFilter[] parameter",
+        "team": "Valve",
+        "bounty": 25000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/383127",
+        "disclosed": "2018-07-27",
+        "chains": [],
+        "tech": [
+          "Laravel/PHP"
+        ],
+        "params": [
+          "countryfilter"
+        ]
+      },
+      {
+        "title": "Blind SQL injection on id.indrive.com",
+        "team": "inDrive",
+        "bounty": 4134,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/2051931",
+        "disclosed": "2023-11-24",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "id"
+        ]
+      },
+      {
+        "title": "SQL Injection in www.hyperpure.com",
+        "team": "Eternal",
+        "bounty": 2000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1044716",
+        "disclosed": "2021-02-22",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "SQL injection in MilestoneFinder order method",
+        "team": "GitLab",
+        "bounty": 2000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/298176",
+        "disclosed": "2018-04-27",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "order"
+        ]
+      },
+      {
+        "title": "[https://reviews.zomato.com] Time Based SQL Injection",
+        "team": "Eternal",
+        "bounty": 1000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/300176",
+        "disclosed": "2018-02-02",
+        "chains": [],
+        "tech": [],
+        "params": []
+      }
+    ],
+    "IDOR / Access Control": [],
+    "XSS": [
+      {
+        "title": "Stored XSS in markdown via the DesignReferenceFilter ",
+        "team": "GitLab",
+        "bounty": 16000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1212067",
+        "disclosed": "2021-10-18",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "XSS in steam react chat client",
+        "team": "Valve",
+        "bounty": 7500,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/409850",
+        "disclosed": "2019-01-07",
+        "chains": [],
+        "tech": [
+          "React"
+        ],
+        "params": []
+      },
+      {
+        "title": "HEY.com email stored XSS",
+        "team": "Basecamp",
+        "bounty": 5000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/982291",
+        "disclosed": "2020-10-27",
+        "chains": [],
+        "tech": [],
+        "params": [
+          "email"
+        ]
+      },
+      {
+        "title": "Stored XSS & SSRF in Lark Docs",
+        "team": "Lark Technologies",
+        "bounty": 3000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/892049",
+        "disclosed": "2021-02-05",
+        "chains": [],
+        "tech": [],
+        "params": []
+      },
+      {
+        "title": "Reflected XSS in AI Chat Bot Greetings at help.shopify.com via Markdown Image Rendering",
+        "team": "Shopify",
+        "bounty": 1600,
+        "severity": "Medium",
+        "url": "https://hackerone.com/reports/2509022",
+        "disclosed": "2026-06-18",
+        "chains": [],
+        "tech": [],
+        "params": []
+      }
+    ],
+    "Auth Bypass": [
+      {
+        "title": "Spring Actuator endpoints publicly available and broken authentication",
+        "team": "LY Corporation",
+        "bounty": 12500,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/838635",
+        "disclosed": "2020-08-06",
+        "chains": [],
+        "tech": [
+          "Spring/Java"
+        ],
+        "params": []
+      },
+      {
+        "title": "Admin Panel Accessed (OAuth Bypassed ) ",
+        "team": "Mapbox",
+        "bounty": 4000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/294911",
+        "disclosed": "2017-12-21",
+        "chains": [],
+        "tech": [
+          "OAuth/OIDC"
+        ],
+        "params": []
+      },
+      {
+        "title": "Authentication Bypass in ID4me handling via Missing JWT Signature Verification in User OIDC",
+        "team": "Nextcloud",
+        "bounty": 2500,
+        "severity": "High",
+        "url": "https://hackerone.com/reports/3489490",
+        "disclosed": "2026-06-07",
+        "chains": [],
+        "tech": [
+          "OAuth/OIDC",
+          "JWT"
+        ],
+        "params": []
+      },
+      {
+        "title": "connect.8x8.com/api/v1: JWT Algorithm Confusion Vulnerability",
+        "team": "8x8",
+        "bounty": 1337,
+        "severity": "High",
+        "url": "https://hackerone.com/reports/3800870",
+        "disclosed": "2026-07-22",
+        "chains": [],
+        "tech": [
+          "JWT"
+        ],
+        "params": []
+      }
+    ],
+    "Race Condition": [
+      {
+        "title": "Race condition in faucet when using starport",
+        "team": "Cosmos",
+        "bounty": 5000,
+        "severity": "Critical",
+        "url": "https://hackerone.com/reports/1438052",
+        "disclosed": "2022-07-26",
+        "chains": [],
+        "tech": [],
+        "params": []
+      }
+    ],
+    "Open Redirect": [
+      {
+        "title": "page.line.me Open Redirect Leading to OAuth Authorization Code Exposure and Access Token Compromise",
+        "team": "LY Corporation",
+        "bounty": 1000,
+        "severity": "High",
+        "url": "https://hackerone.com/reports/3423013",
+        "disclosed": "2026-06-02",
+        "chains": [],
+        "tech": [
+          "OAuth/OIDC"
+        ],
+        "params": [
+          "page",
+          "code",
+          "token"
+        ]
+      }
+    ],
+    "SSTI": [],
+    "Business Logic": []
+  }
+}

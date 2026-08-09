@@ -1,0 +1,353 @@
+{
+  "generated": "2026-08-09T19:45:08.286Z",
+  "techVulnMapping": {
+    "Node.js": [
+      [
+        "Other",
+        46
+      ],
+      [
+        "RCE",
+        25
+      ],
+      [
+        "XSS",
+        5
+      ],
+      [
+        "LFI / Path Traversal",
+        3
+      ],
+      [
+        "HTTP Smuggling",
+        2
+      ],
+      [
+        "SQL Injection",
+        2
+      ],
+      [
+        "Race Condition",
+        2
+      ],
+      [
+        "SSRF",
+        1
+      ]
+    ],
+    "Jenkins/CI": [
+      [
+        "Other",
+        6
+      ],
+      [
+        "RCE",
+        2
+      ]
+    ],
+    "gRPC": [
+      [
+        "Other",
+        13
+      ],
+      [
+        "RCE",
+        1
+      ],
+      [
+        "SQL Injection",
+        1
+      ],
+      [
+        "LFI / Path Traversal",
+        1
+      ]
+    ],
+    "SAML": [
+      [
+        "Auth Bypass",
+        3
+      ],
+      [
+        "Other",
+        2
+      ],
+      [
+        "Privilege Escalation",
+        1
+      ]
+    ],
+    "Kubernetes/Docker": [
+      [
+        "Other",
+        4
+      ],
+      [
+        "RCE",
+        3
+      ],
+      [
+        "LFI / Path Traversal",
+        2
+      ],
+      [
+        "SSRF",
+        1
+      ]
+    ],
+    "Laravel/PHP": [
+      [
+        "Other",
+        12
+      ],
+      [
+        "RCE",
+        9
+      ],
+      [
+        "SQL Injection",
+        5
+      ],
+      [
+        "Account Takeover",
+        3
+      ],
+      [
+        "XSS",
+        3
+      ],
+      [
+        "Info Disclosure",
+        1
+      ],
+      [
+        "SSRF",
+        1
+      ],
+      [
+        "CSRF",
+        1
+      ]
+    ],
+    "Kafka": [
+      [
+        "RCE",
+        3
+      ],
+      [
+        "SQL Injection",
+        1
+      ]
+    ],
+    "Spring/Java": [
+      [
+        "RCE",
+        2
+      ],
+      [
+        "Other",
+        2
+      ],
+      [
+        "Account Takeover",
+        1
+      ],
+      [
+        "Auth Bypass",
+        1
+      ]
+    ],
+    "Postgres/MySQL": [
+      [
+        "Other",
+        2
+      ],
+      [
+        "RCE",
+        1
+      ],
+      [
+        "SQL Injection",
+        1
+      ]
+    ],
+    "AWS": [
+      [
+        "Other",
+        16
+      ],
+      [
+        "SSRF",
+        6
+      ],
+      [
+        "RCE",
+        3
+      ],
+      [
+        "Account Takeover",
+        1
+      ],
+      [
+        "IDOR / Access Control",
+        1
+      ],
+      [
+        "Privilege Escalation",
+        1
+      ]
+    ],
+    "GraphQL": [
+      [
+        "Other",
+        4
+      ],
+      [
+        "RCE",
+        1
+      ],
+      [
+        "SQL Injection",
+        1
+      ]
+    ],
+    "Android": [
+      [
+        "Other",
+        4
+      ],
+      [
+        "Account Takeover",
+        1
+      ],
+      [
+        "RCE",
+        1
+      ],
+      [
+        "Open Redirect",
+        1
+      ]
+    ],
+    "WebSocket": [
+      [
+        "Other",
+        2
+      ],
+      [
+        "Account Takeover",
+        1
+      ]
+    ],
+    "Rails/Ruby": [
+      [
+        "Other",
+        10
+      ],
+      [
+        "RCE",
+        2
+      ],
+      [
+        "IDOR / Access Control",
+        1
+      ],
+      [
+        "Privilege Escalation",
+        1
+      ]
+    ],
+    "JWT": [
+      [
+        "Auth Bypass",
+        2
+      ],
+      [
+        "Other",
+        1
+      ]
+    ],
+    "Elasticsearch": [
+      [
+        "RCE",
+        3
+      ],
+      [
+        "Other",
+        3
+      ],
+      [
+        "XXE",
+        1
+      ]
+    ],
+    "OAuth/OIDC": [
+      [
+        "Auth Bypass",
+        3
+      ],
+      [
+        "Other",
+        2
+      ],
+      [
+        "Account Takeover",
+        1
+      ],
+      [
+        "SQL Injection",
+        1
+      ],
+      [
+        "Open Redirect",
+        1
+      ]
+    ],
+    "iOS": [
+      [
+        "Other",
+        3
+      ]
+    ],
+    "React": [
+      [
+        "XSS",
+        2
+      ],
+      [
+        "RCE",
+        1
+      ]
+    ],
+    "MongoDB": [
+      [
+        "Other",
+        1
+      ],
+      [
+        "Account Takeover",
+        1
+      ]
+    ],
+    "Django/Python": [
+      [
+        "Other",
+        2
+      ],
+      [
+        "SQL Injection",
+        2
+      ],
+      [
+        "RCE",
+        1
+      ]
+    ],
+    "GCP": [
+      [
+        "SSRF",
+        1
+      ]
+    ]
+  }
+}

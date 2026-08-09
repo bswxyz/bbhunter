@@ -1,0 +1,17 @@
+{
+  "generated": "2026-08-09T19:42:51.003Z",
+  "mode": "recent",
+  "perPage": 50,
+  "pagesRequested": 30,
+  "newReportsWritten": 215,
+  "totalOnServer": 215,
+  "severityDistribution": {
+    "Medium": 85,
+    "Low": 47,
+    "Critical": 7,
+    "unknown": 20,
+    "High": 40,
+    "None": 16
+  },
+  "outputFile": "targets/_shared/knowledge/all-reports/raw-recent.jsonl"
+}

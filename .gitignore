@@ -1,6 +1,7 @@
 # Sensitive data
 credentials/
-targets/
+targets/*
+!targets/_shared/
 cache/
 oob-logs/
 mcp-servers/.logs/

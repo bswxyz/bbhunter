@@ -1,0 +1,1128 @@
+{
+  "generated": "2026-08-09T19:05:07.355Z",
+  "totalRaw": 992,
+  "unique": 992,
+  "classes": {
+    "Other": {
+      "count": 431,
+      "topTeams": [
+        [
+          "h1-ctf",
+          75
+        ],
+        [
+          "deptofdefense",
+          54
+        ],
+        [
+          "nodejs-ecosystem",
+          28
+        ],
+        [
+          "ibb",
+          23
+        ],
+        [
+          "curl",
+          21
+        ],
+        [
+          "mtn_group",
+          17
+        ],
+        [
+          "gitlab",
+          14
+        ],
+        [
+          "security",
+          7
+        ],
+        [
+          "brave",
+          7
+        ],
+        [
+          "monero",
+          6
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "remote command execution",
+          8
+        ],
+        [
+          "unauthenticated arbitrary file",
+          7
+        ],
+        [
+          "arbitrary file deletion",
+          7
+        ],
+        [
+          "unauthenticated arbitrary file deletion",
+          7
+        ],
+        [
+          "2006 2020 writeup",
+          6
+        ],
+        [
+          "http request smuggling",
+          5
+        ],
+        [
+          "2020 3187 unauthenticated",
+          5
+        ],
+        [
+          "3187 unauthenticated arbitrary",
+          5
+        ],
+        [
+          "2020 3187 unauthenticated arbitrary",
+          5
+        ],
+        [
+          "3187 unauthenticated arbitrary file",
+          5
+        ],
+        [
+          "2020 3187 unauthenticated arbitrary file",
+          5
+        ],
+        [
+          "3187 unauthenticated arbitrary file deletion",
+          5
+        ],
+        [
+          "heap buffer overflow",
+          4
+        ],
+        [
+          "hacky holidays writeup",
+          4
+        ],
+        [
+          "concatenates unsanitized input",
+          4
+        ]
+      ]
+    },
+    "RCE": {
+      "count": 212,
+      "topTeams": [
+        [
+          "deptofdefense",
+          50
+        ],
+        [
+          "nodejs-ecosystem",
+          22
+        ],
+        [
+          "valve",
+          17
+        ],
+        [
+          "gitlab",
+          10
+        ],
+        [
+          "rocket_chat",
+          7
+        ],
+        [
+          "ibb",
+          7
+        ],
+        [
+          "mtn_group",
+          6
+        ],
+        [
+          "starbucks",
+          6
+        ],
+        [
+          "curl",
+          5
+        ],
+        [
+          "central-security-project",
+          5
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "remote code execution",
+          69
+        ],
+        [
+          "command injection insecure",
+          9
+        ],
+        [
+          "injection insecure command",
+          9
+        ],
+        [
+          "command injection insecure command",
+          9
+        ],
+        [
+          "code execution website",
+          8
+        ],
+        [
+          "remote code execution website",
+          8
+        ],
+        [
+          "insecure command formatting",
+          7
+        ],
+        [
+          "injection insecure command formatting",
+          5
+        ],
+        [
+          "command injection insecure command formatting",
+          5
+        ],
+        [
+          "code execution https",
+          4
+        ],
+        [
+          "remote code execution https",
+          4
+        ],
+        [
+          "insecure command concatenation",
+          4
+        ],
+        [
+          "injection insecure command concatenation",
+          4
+        ],
+        [
+          "command injection insecure command concatenation",
+          4
+        ],
+        [
+          "leading remote code",
+          3
+        ]
+      ]
+    },
+    "Account Takeover": {
+      "count": 105,
+      "topTeams": [
+        [
+          "deptofdefense",
+          24
+        ],
+        [
+          "mtn_group",
+          7
+        ],
+        [
+          "eternal",
+          7
+        ],
+        [
+          "h1-ctf",
+          5
+        ],
+        [
+          "automattic",
+          4
+        ],
+        [
+          "owox",
+          4
+        ],
+        [
+          "khanacademy",
+          3
+        ],
+        [
+          "mars",
+          3
+        ],
+        [
+          "ibm",
+          3
+        ],
+        [
+          "rocket_chat",
+          3
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "leads account takeover",
+          7
+        ],
+        [
+          "click account takeover",
+          5
+        ],
+        [
+          "leading account takeover",
+          5
+        ],
+        [
+          "account takeover https",
+          5
+        ],
+        [
+          "full account takeover",
+          4
+        ],
+        [
+          "subdomain takeover http",
+          4
+        ],
+        [
+          "account takeover password",
+          3
+        ],
+        [
+          "takeover password reset",
+          3
+        ],
+        [
+          "account takeover password reset",
+          3
+        ],
+        [
+          "idor account takeover",
+          3
+        ],
+        [
+          "lead account takeover",
+          3
+        ],
+        [
+          "account takeover without",
+          3
+        ],
+        [
+          "takeover without user",
+          3
+        ],
+        [
+          "without user interaction",
+          3
+        ],
+        [
+          "leads account takeover without",
+          3
+        ]
+      ]
+    },
+    "SQL Injection": {
+      "count": 54,
+      "topTeams": [
+        [
+          "deptofdefense",
+          7
+        ],
+        [
+          "ibm",
+          4
+        ],
+        [
+          "informatica",
+          4
+        ],
+        [
+          "mars",
+          3
+        ],
+        [
+          "mtn_group",
+          3
+        ],
+        [
+          "sony",
+          3
+        ],
+        [
+          "automattic",
+          3
+        ],
+        [
+          "django",
+          2
+        ],
+        [
+          "valve",
+          2
+        ],
+        [
+          "mozilla",
+          2
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "time based injection",
+          2
+        ],
+        [
+          "injection https htus",
+          2
+        ],
+        [
+          "intensedebate injection time",
+          2
+        ],
+        [
+          "injection time based",
+          2
+        ],
+        [
+          "intensedebate injection time based",
+          2
+        ]
+      ]
+    },
+    "XSS": {
+      "count": 38,
+      "topTeams": [
+        [
+          "uber",
+          7
+        ],
+        [
+          "x",
+          4
+        ],
+        [
+          "nodejs-ecosystem",
+          4
+        ],
+        [
+          "basecamp",
+          2
+        ],
+        [
+          "khanacademy",
+          2
+        ],
+        [
+          "rocket_chat",
+          2
+        ],
+        [
+          "ok",
+          2
+        ],
+        [
+          "vkcom",
+          2
+        ],
+        [
+          "mtn_group",
+          1
+        ],
+        [
+          "linkedin",
+          1
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "protected reflected https",
+          5
+        ],
+        [
+          "reflected https uber",
+          5
+        ],
+        [
+          "https uber dfffb25d2cf6ceeb0a27",
+          5
+        ],
+        [
+          "uber dfffb25d2cf6ceeb0a27 endpoint",
+          5
+        ],
+        [
+          "protected reflected https uber",
+          5
+        ],
+        [
+          "reflected https uber dfffb25d2cf6ceeb0a27",
+          5
+        ],
+        [
+          "https uber dfffb25d2cf6ceeb0a27 endpoint",
+          5
+        ],
+        [
+          "protected reflected https uber dfffb25d2cf6ceeb0a27",
+          5
+        ],
+        [
+          "reflected https uber dfffb25d2cf6ceeb0a27 endpoint",
+          5
+        ],
+        [
+          "query parameter generate",
+          3
+        ],
+        [
+          "parameter generate protected",
+          3
+        ],
+        [
+          "generate protected reflected",
+          3
+        ],
+        [
+          "query parameter generate protected",
+          3
+        ],
+        [
+          "parameter generate protected reflected",
+          3
+        ],
+        [
+          "generate protected reflected https",
+          3
+        ]
+      ]
+    },
+    "SSRF": {
+      "count": 34,
+      "topTeams": [
+        [
+          "deptofdefense",
+          7
+        ],
+        [
+          "stripo",
+          3
+        ],
+        [
+          "curl",
+          2
+        ],
+        [
+          "security",
+          2
+        ],
+        [
+          "slack",
+          2
+        ],
+        [
+          "lark_technologies",
+          2
+        ],
+        [
+          "evernote",
+          2
+        ],
+        [
+          "lichess",
+          1
+        ],
+        [
+          "autodesk",
+          1
+        ],
+        [
+          "nintendo",
+          1
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "full read ssrf",
+          3
+        ],
+        [
+          "server side request",
+          2
+        ],
+        [
+          "side request forgery",
+          2
+        ],
+        [
+          "request forgery ssrf",
+          2
+        ],
+        [
+          "server side request forgery",
+          2
+        ],
+        [
+          "side request forgery ssrf",
+          2
+        ],
+        [
+          "server side request forgery ssrf",
+          2
+        ],
+        [
+          "ssrf lark docs",
+          2
+        ]
+      ]
+    },
+    "Info Disclosure": {
+      "count": 29,
+      "topTeams": [
+        [
+          "deptofdefense",
+          16
+        ],
+        [
+          "slack",
+          2
+        ],
+        [
+          "starbucks",
+          2
+        ],
+        [
+          "mtn_group",
+          1
+        ],
+        [
+          "upchieve",
+          1
+        ],
+        [
+          "gsa_vdp",
+          1
+        ],
+        [
+          "khanacademy",
+          1
+        ],
+        [
+          "shopify",
+          1
+        ],
+        [
+          "uber",
+          1
+        ],
+        [
+          "h1-ctf",
+          1
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "critical information disclosure",
+          3
+        ],
+        [
+          "sensitive data exposure",
+          2
+        ],
+        [
+          "sensitive information disclosure",
+          2
+        ]
+      ]
+    },
+    "Auth Bypass": {
+      "count": 24,
+      "topTeams": [
+        [
+          "rocket_chat",
+          4
+        ],
+        [
+          "deptofdefense",
+          4
+        ],
+        [
+          "mtn_group",
+          2
+        ],
+        [
+          "ibb",
+          2
+        ],
+        [
+          "shopify",
+          2
+        ],
+        [
+          "lemlist",
+          1
+        ],
+        [
+          "ibm",
+          1
+        ],
+        [
+          "github",
+          1
+        ],
+        [
+          "drugs_com",
+          1
+        ],
+        [
+          "nextcloud",
+          1
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "authentication bypass leads",
+          2
+        ],
+        [
+          "authentication bypass using",
+          2
+        ]
+      ]
+    },
+    "IDOR / Access Control": {
+      "count": 22,
+      "topTeams": [
+        [
+          "mtn_group",
+          4
+        ],
+        [
+          "deptofdefense",
+          3
+        ],
+        [
+          "ibm",
+          3
+        ],
+        [
+          "semrush",
+          2
+        ],
+        [
+          "mars",
+          1
+        ],
+        [
+          "security",
+          1
+        ],
+        [
+          "av",
+          1
+        ],
+        [
+          "x",
+          1
+        ],
+        [
+          "h1-ctf",
+          1
+        ],
+        [
+          "palo_alto_software",
+          1
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "insecure direct object",
+          3
+        ],
+        [
+          "idor mtnmobad mtnbusiness",
+          2
+        ],
+        [
+          "direct object reference",
+          2
+        ],
+        [
+          "insecure direct object reference",
+          2
+        ]
+      ]
+    },
+    "File Upload": {
+      "count": 11,
+      "topTeams": [
+        [
+          "deptofdefense",
+          3
+        ],
+        [
+          "gitlab",
+          2
+        ],
+        [
+          "bykea",
+          1
+        ],
+        [
+          "mars",
+          1
+        ],
+        [
+          "stripo",
+          1
+        ],
+        [
+          "flickr",
+          1
+        ],
+        [
+          "starbucks",
+          1
+        ],
+        [
+          "ok",
+          1
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "unrestricted file upload",
+          3
+        ],
+        [
+          "arbitrary file read",
+          3
+        ]
+      ]
+    },
+    "Privilege Escalation": {
+      "count": 10,
+      "topTeams": [
+        [
+          "deptofdefense",
+          2
+        ],
+        [
+          "shopify",
+          2
+        ],
+        [
+          "ui",
+          2
+        ],
+        [
+          "dust",
+          1
+        ],
+        [
+          "rocket_chat",
+          1
+        ],
+        [
+          "gitlab",
+          1
+        ],
+        [
+          "ok",
+          1
+        ]
+      ],
+      "titlePatterns": [
+        [
+          "email confirmation bypass",
+          2
+        ],
+        [
+          "privilege escalation from",
+          2
+        ],
+        [
+          "escalation from user",
+          2
+        ],
+        [
+          "privilege escalation from user",
+          2
+        ]
+      ]
+    },
+    "XXE": {
+      "count": 7,
+      "topTeams": [
+        [
+          "deptofdefense",
+          2
+        ],
+        [
+          "adobe",
+          1
+        ],
+        [
+          "elastic",
+          1
+        ],
+        [
+          "starbucks",
+          1
+        ],
+        [
+          "duckduckgo",
+          1
+        ],
+        [
+          "semrush",
+          1
+        ]
+      ],
+      "titlePatterns": []
+    },
+    "Business Logic": {
+      "count": 6,
+      "topTeams": [
+        [
+          "ibb",
+          3
+        ],
+        [
+          "yelp",
+          1
+        ],
+        [
+          "h1-ctf",
+          1
+        ],
+        [
+          "upserve",
+          1
+        ]
+      ],
+      "titlePatterns": []
+    },
+    "CSRF": {
+      "count": 3,
+      "topTeams": [
+        [
+          "vkcom",
+          1
+        ],
+        [
+          "ok",
+          1
+        ],
+        [
+          "stripo",
+          1
+        ]
+      ],
+      "titlePatterns": []
+    },
+    "SSTI": {
+      "count": 3,
+      "topTeams": [
+        [
+          "gitlab",
+          2
+        ],
+        [
+          "informatica",
+          1
+        ]
+      ],
+      "titlePatterns": []
+    },
+    "Race Condition": {
+      "count": 2,
+      "topTeams": [
+        [
+          "cosmos",
+          1
+        ],
+        [
+          "deptofdefense",
+          1
+        ]
+      ],
+      "titlePatterns": []
+    },
+    "GraphQL": {
+      "count": 1,
+      "topTeams": [
+        [
+          "security",
+          1
+        ]
+      ],
+      "titlePatterns": []
+    }
+  },
+  "topTeams": [
+    [
+      "deptofdefense",
+      174
+    ],
+    [
+      "h1-ctf",
+      85
+    ],
+    [
+      "nodejs-ecosystem",
+      58
+    ],
+    [
+      "mtn_group",
+      41
+    ],
+    [
+      "ibb",
+      35
+    ],
+    [
+      "gitlab",
+      33
+    ],
+    [
+      "curl",
+      28
+    ],
+    [
+      "valve",
+      25
+    ],
+    [
+      "ibm",
+      20
+    ],
+    [
+      "starbucks",
+      20
+    ]
+  ],
+  "recurringTokens": [
+    [
+      "admin",
+      41
+    ],
+    [
+      "upload",
+      24
+    ],
+    [
+      "token",
+      23
+    ],
+    [
+      "pin",
+      12
+    ],
+    [
+      "deserial",
+      12
+    ],
+    [
+      "team",
+      11
+    ],
+    [
+      "import",
+      11
+    ],
+    [
+      "otp",
+      10
+    ],
+    [
+      "session",
+      9
+    ],
+    [
+      "cookie",
+      8
+    ],
+    [
+      "metadata",
+      8
+    ],
+    [
+      "password reset",
+      7
+    ],
+    [
+      "prototype",
+      7
+    ],
+    [
+      "csrf",
+      6
+    ],
+    [
+      "pollution",
+      5
+    ],
+    [
+      "graphql",
+      4
+    ],
+    [
+      "download",
+      4
+    ],
+    [
+      "export",
+      3
+    ],
+    [
+      "2fa",
+      3
+    ],
+    [
+      "invite",
+      3
+    ],
+    [
+      "regex",
+      2
+    ],
+    [
+      "websocket",
+      2
+    ],
+    [
+      "race",
+      2
+    ],
+    [
+      "jwt",
+      1
+    ],
+    [
+      "preview",
+      1
+    ],
+    [
+      "chaining",
+      1
+    ],
+    [
+      "webhook",
+      1
+    ],
+    [
+      "timing",
+      1
+    ],
+    [
+      "oauth",
+      1
+    ],
+    [
+      "serialize",
+      1
+    ]
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "generated": "2026-08-09T19:45:08.286Z",
+  "chains": [
+    {
+      "pattern": "LFI / Path Traversal → RCE",
+      "count": 9,
+      "examples": [
+        {
+          "title": "Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773) (CVE-2021-42013)",
+          "bounty": 1000,
+          "team": "Internet Bug Bounty",
+          "url": "https://hackerone.com/reports/1400238"
+        },
+        {
+          "title": "Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.50",
+          "bounty": 1000,
+          "team": "Internet Bug Bounty",
+          "url": "https://hackerone.com/reports/1404731"
+        },
+        {
+          "title": "Server-side RCE through directory traversal-based arbitrary file write",
+          "bounty": null,
+          "team": "Rocket.Chat",
+          "url": "https://hackerone.com/reports/1049367"
+        },
+        {
+          "title": "Unauthenticated Path Traversal and Command Injection in Trellix Enterprise Security Manager 11.6.10",
+          "bounty": null,
+          "team": "Trellix",
+          "url": "https://hackerone.com/reports/2817658"
+        },
+        {
+          "title": "Path Traversal in SFTP QUOTE command leads to Arbitrary File Write and potential RCE",
+          "bounty": null,
+          "team": "curl",
+          "url": "https://hackerone.com/reports/3293177"
+        }
+      ]
+    },
+    {
+      "pattern": "IDOR / Access Control → Account Takeover",
+      "count": 8,
+      "examples": [
+        {
+          "title": "IDOR in API applications (able to see any API token, leads to account takeover)",
+          "bounty": null,
+          "team": "Automattic",
+          "url": "https://hackerone.com/reports/1695454"
+        },
+        {
+          "title": "IDOR + Account Takeover  [UNAUTHENTICATED]",
+          "bounty": null,
+          "team": "U.S. Dept Of Defense",
+          "url": "https://hackerone.com/reports/1004750"
+        },
+        {
+          "title": "IDOR Leads To Account Takeover Without User Interaction",
+          "bounty": null,
+          "team": "MTN Group",
+          "url": "https://hackerone.com/reports/1272478"
+        },
+        {
+          "title": "Singapore - Account Takeover via IDOR",
+          "bounty": null,
+          "team": "Starbucks",
+          "url": "https://hackerone.com/reports/876300"
+        },
+        {
+          "title": "IDOR to account takeover on POST to █████████ by changing member_id parameter",
+          "bounty": null,
+          "team": "Mars",
+          "url": "https://hackerone.com/reports/2132183"
+        }
+      ]
+    },
+    {
+      "pattern": "File Upload → RCE",
+      "count": 6,
+      "examples": [
+        {
+          "title": "[Kafka Connect] [JdbcSinkConnector][HttpSinkConnector] RCE by leveraging file upload via SQLite JDBC driver and SSRF to internal Jolokia",
+          "bounty": 5000,
+          "team": "Aiven Ltd",
+          "url": "https://hackerone.com/reports/1547877"
+        },
+        {
+          "title": "Unrestricted File Upload Leads to RCE on mobile.starbucks.com.sg",
+          "bounty": null,
+          "team": "Starbucks",
+          "url": "https://hackerone.com/reports/1027822"
+        },
+        {
+          "title": "Remote code execution due to unvalidated file upload",
+          "bounty": null,
+          "team": "MTN Group",
+          "url": "https://hackerone.com/reports/1164452"
+        },
+        {
+          "title": "RCE via File Upload  with a Null Byte Truncated File Extension at https://██████/",
+          "bounty": null,
+          "team": "U.S. Dept Of Defense",
+          "url": "https://hackerone.com/reports/2054184"
+        },
+        {
+          "title": "Unrestricted file upload (RCE)",
+          "bounty": null,
+          "team": "Node.js third-party modules",
+          "url": "https://hackerone.com/reports/343726"
+        }
+      ]
+    },
+    {
+      "pattern": "XXE → SSRF",
+      "count": 2,
+      "examples": [
+        {
+          "title": "LFI and SSRF via XXE in emblem editor",
+          "bounty": 1500,
+          "team": "Rockstar Games",
+          "url": "https://hackerone.com/reports/347139"
+        },
+        {
+          "title": "Non-production Open Database In Combination With XXE Leads To SSRF",
+          "bounty": null,
+          "team": "Evernote",
+          "url": "https://hackerone.com/reports/742808"
+        }
+      ]
+    },
+    {
+      "pattern": "HTTP Smuggling → Account Takeover",
+      "count": 2,
+      "examples": [
+        {
+          "title": "Stealing Zomato X-Access-Token: in Bulk using HTTP Request Smuggling on api.zomato.com",
+          "bounty": null,
+          "team": "Eternal",
+          "url": "https://hackerone.com/reports/771666"
+        },
+        {
+          "title": "Mass account takeovers using HTTP Request Smuggling on https://slackb.com/ to steal session cookies",
+          "bounty": null,
+          "team": "Slack",
+          "url": "https://hackerone.com/reports/737140"
+        }
+      ]
+    },
+    {
+      "pattern": "XSS → Account Takeover",
+      "count": 2,
+      "examples": [
+        {
+          "title": "Account takeover via XSS",
+          "bounty": null,
+          "team": "Rocket.Chat",
+          "url": "https://hackerone.com/reports/735638"
+        },
+        {
+          "title": "[Meetup][World ID][OIDC] Insufficient Filtering of \"state\" Parameter in Response Mode form_post leads to XSS and ATO",
+          "bounty": null,
+          "team": "Tools for Humanity",
+          "url": "https://hackerone.com/reports/2515808"
+        }
+      ]
+    },
+    {
+      "pattern": "SSRF → RCE",
+      "count": 2,
+      "examples": [
+        {
+          "title": "[Kafka Connect] [JdbcSinkConnector][HttpSinkConnector] RCE by leveraging file upload via SQLite JDBC driver and SSRF to internal Jolokia",
+          "bounty": 5000,
+          "team": "Aiven Ltd",
+          "url": "https://hackerone.com/reports/1547877"
+        },
+        {
+          "title": "SSRF in https://www.zomato.com████ allows reading local files and website source code",
+          "bounty": null,
+          "team": "Eternal",
+          "url": "https://hackerone.com/reports/271224"
+        }
+      ]
+    },
+    {
+      "pattern": "CSRF → Account Takeover",
+      "count": 2,
+      "examples": [
+        {
+          "title": "CSRF to account takeover in https://█████/",
+          "bounty": null,
+          "team": "U.S. Dept Of Defense",
+          "url": "https://hackerone.com/reports/1018270"
+        },
+        {
+          "title": "CSRF to account takeover in https://███████.mil/",
+          "bounty": null,
+          "team": "U.S. Dept Of Defense",
+          "url": "https://hackerone.com/reports/987751"
+        }
+      ]
+    },
+    {
+      "pattern": "SQL Injection → Info Disclosure",
+      "count": 1,
+      "examples": [
+        {
+          "title": "WordPress DB Class, bad implementation of prepare method guides to sqli and information disclosure",
+          "bounty": null,
+          "team": "WordPress",
+          "url": "https://hackerone.com/reports/179920"
+        }
+      ]
+    },
+    {
+      "pattern": "SSTI → RCE",
+      "count": 1,
+      "examples": [
+        {
+          "title": "Apache solr RCE via velocity template",
+          "bounty": null,
+          "team": "U.S. Dept Of Defense",
+          "url": "https://hackerone.com/reports/822002"
+        }
+      ]
+    },
+    {
+      "pattern": "Open Redirect → Account Takeover",
+      "count": 1,
+      "examples": [
+        {
+          "title": "1-Click Account Takeover via Open Redirect through Regex Bypass in Domain Validation",
+          "bounty": 0,
+          "team": "Khan Academy",
+          "url": "https://hackerone.com/reports/3723458"
+        }
+      ]
+    },
+    {
+      "pattern": "Auth Bypass → RCE",
+      "count": 1,
+      "examples": [
+        {
+          "title": "Authentication bypass and RCE on the https://████ due to exposed Cisco TelePresence SX80 with default credentials",
+          "bounty": null,
+          "team": "U.S. Dept Of Defense",
+          "url": "https://hackerone.com/reports/684070"
+        }
+      ]
+    }
+  ]
+}

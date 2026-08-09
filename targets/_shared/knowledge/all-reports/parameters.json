@@ -1,0 +1,470 @@
+{
+  "generated": "2026-08-09T19:45:08.286Z",
+  "topParams": [
+    {
+      "parameter": "code",
+      "count": 100,
+      "exampleTitles": [
+        "Several simple remote code execution in pdf-image",
+        "Remote Code Execution in Slack desktop apps + bonus",
+        "Open memory dump method leaking customer information ,secret keys , password , source code & admin accounts"
+      ]
+    },
+    {
+      "parameter": "file",
+      "count": 83,
+      "exampleTitles": [
+        "SSRF & unrestricted file upload on https://my.stripo.email/",
+        "path traversal vulnerability in Grafana 8.x allows \" local file read \"",
+        "[CVE-2020-3452] Unauthenticated file read in Cisco ASA"
+      ]
+    },
+    {
+      "parameter": "path",
+      "count": 32,
+      "exampleTitles": [
+        "Korea - LFI via path traversal at https://msr.istarbucks.co.kr:6443/appif/",
+        "Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773) (CVE-2021-42013)",
+        "Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.50"
+      ]
+    },
+    {
+      "parameter": "email",
+      "count": 25,
+      "exampleTitles": [
+        "SSRF & unrestricted file upload on https://my.stripo.email/",
+        "Email Confirmation Bypass in myshop.myshopify.com that Leads to Full Privilege Escalation to Any Shop Owner by Taking Advantage of the Shopify SSO",
+        "[Part II] Email Confirmation Bypass in myshop.myshopify.com that Leads to Full Privilege Escalation"
+      ]
+    },
+    {
+      "parameter": "password",
+      "count": 23,
+      "exampleTitles": [
+        "Open memory dump method leaking customer information ,secret keys , password , source code & admin accounts",
+        "Exposure Of Admin Username & Password",
+        "password reset token leaking allowed for ATO of an Uber account"
+      ]
+    },
+    {
+      "parameter": "token",
+      "count": 20,
+      "exampleTitles": [
+        "Absence of Token expiry leads to Unauthorized login Access",
+        "Stealing Zomato X-Access-Token: in Bulk using HTTP Request Smuggling on api.zomato.com",
+        "Authentication Bypass in login-token Authentication Method"
+      ]
+    },
+    {
+      "parameter": "url",
+      "count": 20,
+      "exampleTitles": [
+        "SSRF via maliciously crafted URL due to host confusion",
+        "SQL injection in URL path processing on www.ibm.com",
+        "HTML injection in API response including request url"
+      ]
+    },
+    {
+      "parameter": "id",
+      "count": 14,
+      "exampleTitles": [
+        "Disclosing  PolicyPageAssetGroup in Private Programs via /graphql `gid://hackerone/PolicyPageAssetGroupsIndex::PolicyPageAssetGroup/{id}`",
+        "████████ portal is open to enumeration once authenticated.  Session ID's appear static.  All PII available once a valid session ID is found.",
+        "blind sql on  [ https://argocd.upchieve.org/login?return_url=id= ]"
+      ]
+    },
+    {
+      "parameter": "page",
+      "count": 10,
+      "exampleTitles": [
+        "[Critical] Insufficient Access Control On Registration Page of Webapps Website Allows Privilege Escalation to Administrator ",
+        "Misconfigurated login page able to lock login action for any account without user interaction",
+        "Endpoint Redirects to Admin Page and Provides Admin role"
+      ]
+    },
+    {
+      "parameter": "state",
+      "count": 10,
+      "exampleTitles": [
+        "[H1-2006 2020] Bypassing access control checks by modifying the URL, internal application state, or the HTML page, or using a custom API attack tool",
+        "[Meetup][World ID][OIDC] Insufficient Filtering of \"state\" Parameter in Response Mode form_post leads to XSS and ATO",
+        "Cross‑Layer State Confusion in libcurl: Credential & Key‑Material Persistence Across Redirect / Connection Reuse Boundaries"
+      ]
+    },
+    {
+      "parameter": "type",
+      "count": 9,
+      "exampleTitles": [
+        "One-click account hijack for anyone using Apple sign-in with Reddit, due to response-type switch + leaking href to XSS on www.redditmedia.com",
+        "DoS: type confusion in mrb_no_method_error",
+        "Struct type confusion RCE"
+      ]
+    },
+    {
+      "parameter": "permission",
+      "count": 8,
+      "exampleTitles": [
+        "Permission Model bypass via FileHandle.utimes() in the promises API",
+        "Unix domain socket server bypasses --permission network restrictions (incomplete CVE-2026-21636 fix)",
+        "Permission Model Bypass via `process.report.writeReport()` Path Misvalidation"
+      ]
+    },
+    {
+      "parameter": "prototype",
+      "count": 7,
+      "exampleTitles": [
+        "[klona] Prototype pollution",
+        "Sending arbitrary IPC messages via overriding Function.prototype.apply",
+        "Sending arbitrary IPC messages via overriding Array.prototype.push"
+      ]
+    },
+    {
+      "parameter": "username",
+      "count": 6,
+      "exampleTitles": [
+        "Exposure Of Admin Username & Password",
+        "Default Admin Username and Password on █████ Server at █████████mil",
+        "two aws access key and secret key and database username and password exposed "
+      ]
+    },
+    {
+      "parameter": "query",
+      "count": 5,
+      "exampleTitles": [
+        "Authenticated Elasticsearch Painless script execution via Query.search.sort_query on hackerone.com/graphql",
+        "muber-id Query Parameter Can Generate SSL-protected Reflected XSS in https://m.uber.com/0-dfffb25d2cf6ceeb0a27.js Endpoint",
+        "lite:sess Query Parameter Can Generate SSL-protected Reflected XSS in https://m.uber.com/0-dfffb25d2cf6ceeb0a27.js Endpoint"
+      ]
+    },
+    {
+      "parameter": "filename",
+      "count": 4,
+      "exampleTitles": [
+        "Arbitrary File Read at ███ via filename parameter",
+        "curl External-Controlled Filename in `--url @file` Leads to Arbitrary File Overwrite",
+        "[anywhere] An iframe element with url to malicious HTML file (with eg. JavaScript malware) can be used as filename and served via anywhere"
+      ]
+    },
+    {
+      "parameter": "order",
+      "count": 3,
+      "exampleTitles": [
+        "Endpoint without access control leads to order informations and status changes",
+        "SQL injection in MilestoneFinder order method",
+        "I.D.O.R To Order,Book,Buy,reserve On YELP FOR FREE (UNAUTHORIZED USE OF OTHER USER'S CREDIT CARD)"
+      ]
+    },
+    {
+      "parameter": "search",
+      "count": 3,
+      "exampleTitles": [
+        "XXE in Enterprise Search's App Search web crawler",
+        "Authenticated Elasticsearch Painless script execution via Query.search.sort_query on hackerone.com/graphql",
+        "DNS domain search list followed for extant domain missing A or AAAA records"
+      ]
+    },
+    {
+      "parameter": "scope",
+      "count": 3,
+      "exampleTitles": [
+        "RCE + Supply Chain Attack via pull_request_target in content-scope-scripts/semver-label.yml — Affects All DuckDuckGo Browsers",
+        "UI Consent Bypass via Comma Injection in `addAutoApproveTarget` — User-Approval Dialog and Persistence Layer Disagree on Target Scope, Yielding Authen",
+        "libcurl 8.20.0 ignores HTTP Digest domain protection space and preemptively leaks Digest auth outside the declared scope"
+      ]
+    },
+    {
+      "parameter": "format",
+      "count": 2,
+      "exampleTitles": [
+        "CVE-2022-40604: Apache Airflow: Format String Vulnerability",
+        "Unauthorized Account Access via Leaked Credentials in URL Format (Account Takeover )"
+      ]
+    },
+    {
+      "parameter": "host",
+      "count": 2,
+      "exampleTitles": [
+        "Password Reset link hijacking via Host Header Poisoning leads to account takeover",
+        "Subdomain Takeover via Host Header Injection on www.█████"
+      ]
+    },
+    {
+      "parameter": "name",
+      "count": 2,
+      "exampleTitles": [
+        "Blind stored xss [parcel.grab.com] > name parameter ",
+        "Stored XSS via Full Name field in userlog email entries"
+      ]
+    },
+    {
+      "parameter": "filter",
+      "count": 2,
+      "exampleTitles": [
+        "Inverted ternary in peerlist_manager::filter() allows unlimited whitelist entries per host via different ports",
+        "Unauthenticated RCE in Taskcluster web-server via GraphQL filter argument (sift $where)"
+      ]
+    },
+    {
+      "parameter": "clientid",
+      "count": 2,
+      "exampleTitles": [
+        "Blind SQL injection via clientid parameter in zone‑include.php",
+        "Reflected XSS via clientid parameter in zone‑include.php"
+      ]
+    },
+    {
+      "parameter": "via",
+      "count": 2,
+      "exampleTitles": [
+        "Authenticated Elasticsearch Painless script execution via Query.search.sort_query on hackerone.com/graphql",
+        "Incomplete fix for CVE-2022-35406: meta-redirect content-type check bypassable via parameter injection"
+      ]
+    },
+    {
+      "parameter": "redirect_url",
+      "count": 2,
+      "exampleTitles": [
+        "NULL pointer dereference in libcurl URL API redirect_url() with CURLU_DEFAULT_SCHEME",
+        "Heap-OOB read in urlapi `redirect_url()` via `CURLU_GUESS_SCHEME` + `CURLU_NO_GUESS_SCHEME` flow"
+      ]
+    },
+    {
+      "parameter": "encoding",
+      "count": 1,
+      "exampleTitles": [
+        "HTTP request smuggling using malformed Transfer-Encoding header"
+      ]
+    },
+    {
+      "parameter": "nonce",
+      "count": 1,
+      "exampleTitles": [
+        "New XSS vector in ReaderMode with %READER-TITLE-NONCE%"
+      ]
+    },
+    {
+      "parameter": "host_",
+      "count": 1,
+      "exampleTitles": [
+        "HTTP request smuggling with Origin Rules using newlines in the host_header action parameter"
+      ]
+    },
+    {
+      "parameter": "action",
+      "count": 1,
+      "exampleTitles": [
+        "HTTP request smuggling with Origin Rules using newlines in the host_header action parameter"
+      ]
+    },
+    {
+      "parameter": "wizard",
+      "count": 1,
+      "exampleTitles": [
+        "[SSRF] my.stripo.email via the setup-wizard parameter"
+      ]
+    },
+    {
+      "parameter": "role",
+      "count": 1,
+      "exampleTitles": [
+        "Endpoint Redirects to Admin Page and Provides Admin role"
+      ]
+    },
+    {
+      "parameter": "server",
+      "count": 1,
+      "exampleTitles": [
+        "Grafana RCE via SMTP server parameter injection"
+      ]
+    },
+    {
+      "parameter": "return_url",
+      "count": 1,
+      "exampleTitles": [
+        "blind sql on  [ https://argocd.upchieve.org/login?return_url=id= ]"
+      ]
+    },
+    {
+      "parameter": "mail",
+      "count": 1,
+      "exampleTitles": [
+        "Exim use-after-free vulnerability while reading mail header involving BDAT commands"
+      ]
+    },
+    {
+      "parameter": "line",
+      "count": 1,
+      "exampleTitles": [
+        "RCE by command line argument injection to `gm convert` in `/edit/process?a=crop`"
+      ]
+    },
+    {
+      "parameter": "member_id",
+      "count": 1,
+      "exampleTitles": [
+        "IDOR to account takeover on POST to █████████ by changing member_id parameter"
+      ]
+    },
+    {
+      "parameter": "invite_code",
+      "count": 1,
+      "exampleTitles": [
+        "SQL Injection on prod.oidc-proxy.prod.webservices.mozgcp.net via invite_code parameter - Mozilla social inscription"
+      ]
+    },
+    {
+      "parameter": "data",
+      "count": 1,
+      "exampleTitles": [
+        "Lack of Tenant Scoping Enables Limited Cross-Tenant Data Querying and Mutation"
+      ]
+    },
+    {
+      "parameter": "user_id",
+      "count": 1,
+      "exampleTitles": [
+        "Solr Injection in `user_id` parameter at :/v2/leaderboard_v2.json"
+      ]
+    },
+    {
+      "parameter": "msg",
+      "count": 1,
+      "exampleTitles": [
+        "[git-dummy-commit] Command injection on the msg parameter"
+      ]
+    },
+    {
+      "parameter": "to",
+      "count": 1,
+      "exampleTitles": [
+        "SMTP CRLF Injection in curl/libcurl via MAIL FROM/RCPT TO parameters"
+      ]
+    },
+    {
+      "parameter": "and",
+      "count": 1,
+      "exampleTitles": [
+        "HTTP/3 Protocol Smuggling and Header Injection via CRLF in QPACK value conversion"
+      ]
+    },
+    {
+      "parameter": "order_id",
+      "count": 1,
+      "exampleTitles": [
+        "[www.zomato.com] SQLi on `order_id` parameter"
+      ]
+    },
+    {
+      "parameter": "limit",
+      "count": 1,
+      "exampleTitles": [
+        "Stored XSS via SVG Upload — check_content() Blocklist Bypass & 256-Byte Scan Limit (Self-Propagating Worm)"
+      ]
+    },
+    {
+      "parameter": "nameserver",
+      "count": 1,
+      "exampleTitles": [
+        "Stored XSS in nameserver field on account settings page"
+      ]
+    },
+    {
+      "parameter": "sort_",
+      "count": 1,
+      "exampleTitles": [
+        "Authenticated Elasticsearch Painless script execution via Query.search.sort_query on hackerone.com/graphql"
+      ]
+    },
+    {
+      "parameter": "curl_bump_",
+      "count": 1,
+      "exampleTitles": [
+        "HTTP/2 proxy CONNECT tunnel unbounded 1xx chain (missing Curl_bump_headersize cap in cf-h2-proxy.c)"
+      ]
+    },
+    {
+      "parameter": "http",
+      "count": 1,
+      "exampleTitles": [
+        "CRLF Injection via Custom HTTP Headers"
+      ]
+    },
+    {
+      "parameter": "limitation",
+      "count": 1,
+      "exampleTitles": [
+        "PHP code injection via unexpected delivery limitation parameter"
+      ]
+    },
+    {
+      "parameter": "refresh",
+      "count": 1,
+      "exampleTitles": [
+        "Reflected XSS via unsanitised refresh parameter in zone invocation tag"
+      ]
+    },
+    {
+      "parameter": "missing",
+      "count": 1,
+      "exampleTitles": [
+        "jitsi-meet: Prosody/Jigasi missing header whitelist in mod_filter_iq_rayo allows arbitrary SIP header injection and Caller ID spoofing"
+      ]
+    },
+    {
+      "parameter": "sip",
+      "count": 1,
+      "exampleTitles": [
+        "jitsi-meet: Prosody/Jigasi missing header whitelist in mod_filter_iq_rayo allows arbitrary SIP header injection and Caller ID spoofing"
+      ]
+    },
+    {
+      "parameter": "response",
+      "count": 1,
+      "exampleTitles": [
+        "libcurl: HTTP/1.x bare LF byte in response header value enables cookie jar pollution and POST body/credential exfiltration via redirect — RC=0, curl 8"
+      ]
+    },
+    {
+      "parameter": "chunked",
+      "count": 1,
+      "exampleTitles": [
+        "Incomplete Suppression of  Transfer-Encoding: chunked Header in HTTP/2 After Redirect From HTTP/1.1"
+      ]
+    },
+    {
+      "parameter": "positional",
+      "count": 1,
+      "exampleTitles": [
+        "Node --run POSIX positional argument escaping allows shell command injection"
+      ]
+    },
+    {
+      "parameter": "countryfilter",
+      "count": 1,
+      "exampleTitles": [
+        "SQL Injection in report_xml.php through countryFilter[] parameter"
+      ]
+    },
+    {
+      "parameter": "sess",
+      "count": 1,
+      "exampleTitles": [
+        "lite:sess Query Parameter Can Generate SSL-protected Reflected XSS in https://m.uber.com/0-dfffb25d2cf6ceeb0a27.js Endpoint"
+      ]
+    },
+    {
+      "parameter": "size",
+      "count": 1,
+      "exampleTitles": [
+        "Negative size parameter in mb_split"
+      ]
+    },
+    {
+      "parameter": "embedded_submission_form_uuid",
+      "count": 1,
+      "exampleTitles": [
+        "SQL injection in GraphQL endpoint through embedded_submission_form_uuid parameter"
+      ]
+    }
+  ]
+}
