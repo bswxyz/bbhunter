@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to harnesses.json and set the EXACT non-interactive commands you use. The runner merges these over the built-in defaults. Fields: command (string, PATH name or absolute path), args (string[]; the token \"{PROMPT}\" is replaced by the prompt if present, otherwise the prompt is sent on stdin), promptVia (\"stdin\" | \"arg\"), cwd (optional).",
+
+  "claude":   { "command": "claude", "args": ["-p"], "promptVia": "stdin" },
+  "codex":    { "command": "codex", "args": ["exec"], "promptVia": "stdin" },
+  "deepseek": { "command": "/Users/biswaskhatiwada/.bugbounty/conductor/runners/deepseek.sh", "args": [], "promptVia": "stdin" }
+}

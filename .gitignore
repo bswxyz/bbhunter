@@ -28,3 +28,6 @@ evidence/test-target/
 
 # OS
 .DS_Store
+
+# Conductor per-agent scratch (prompts, task specs, result.json, agent.log)
+targets/*/.conductor/

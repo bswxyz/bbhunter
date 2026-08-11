@@ -22,7 +22,7 @@
 
 set -euo pipefail
 
-VERSION="1.0.0"
+VERSION="2.0.0"
 BB_DIR="${BB_DIR:-$HOME/.bugbounty}"
 SCRIPT_DIR="$BB_DIR/scripts"
 WORDLIST_DIR="${WORDLIST_DIR:-$HOME/wordlists}"
@@ -54,6 +54,9 @@ show_help() {
   echo "                        --standard All 13 phases (~20 min) [default]"
   echo "                        --deep     Exhaustive scan (hours)"
   echo "  ${GREEN}hunt <target>${NC}        Start automated hunting on recon results"
+  echo "  ${GREEN}autopilot <domain>${NC}   Autonomous multi-agent hunt: intake → parallel hunt → validate → draft"
+  echo "                        --dry-run  --scope a,b  --parallel N  --model M  --checkpoint MODE"
+  echo "  ${GREEN}daily${NC}                Show today's progress toward the daily critical goal"
   echo "  ${GREEN}report <target>${NC}      Generate findings summary report"
   echo "  ${GREEN}status${NC}               Show system status (tools, targets, scans)"
   echo "  ${GREEN}dashboard${NC}            Open the MCP server dashboard"
@@ -470,6 +473,8 @@ case "$COMMAND" in
   install)    cmd_install "$@" ;;
   recon)      cmd_recon "$@" ;;
   hunt)       cmd_hunt "$@" ;;
+  autopilot)  node "$BB_DIR/conductor/cli.js" "$@" ;;
+  daily)      node "$BB_DIR/conductor/daily.js" "$@" ;;
   report)     cmd_report "$@" ;;
   status)     cmd_status "$@" ;;
   dashboard)  cmd_dashboard "$@" ;;

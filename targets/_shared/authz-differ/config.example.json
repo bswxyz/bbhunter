@@ -1,0 +1,23 @@
+{
+  "_comment": "Fill this ONLY with credentials from test accounts YOU OWN, for a target you are AUTHORIZED to test. attacker_a and attacker_b must be two DIFFERENT accounts you control. Never put another person's session here. Never point base_url at a target you lack authorization for.",
+  "identities": {
+    "attacker_a": {
+      "headers": {
+        "Authorization": "Bearer <TOKEN_FOR_ACCOUNT_A_YOU_OWN>",
+        "Cookie": "<SESSION_COOKIE_FOR_ACCOUNT_A_YOU_OWN>"
+      }
+    },
+    "attacker_b": {
+      "headers": {
+        "Authorization": "Bearer <TOKEN_FOR_ACCOUNT_B_YOU_OWN>",
+        "Cookie": "<SESSION_COOKIE_FOR_ACCOUNT_B_YOU_OWN>"
+      }
+    },
+    "unauth": {
+      "headers": {}
+    }
+  },
+  "priv_order": ["unauth", "attacker_b", "attacker_a"],
+  "discovery_doc": "./specs/target_discovery.json",
+  "dry_run": true
+}

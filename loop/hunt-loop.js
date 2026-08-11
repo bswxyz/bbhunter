@@ -26,11 +26,15 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { homedir } from 'node:os';
+import { fileURLToPath } from 'node:url';
 
 const BUGBOUNTY_DIR = join(homedir(), '.bugbounty');
 const LOOP_DIR = join(BUGBOUNTY_DIR, 'loop');
 const STATE_PATH = join(LOOP_DIR, 'state.json');
-const TARGETS_DIR = join(homedir(), 'targets');
+// Canonical targets tree — the same one the CLI, recon pipeline, and KB use
+// (~/.bugbounty/targets). Overridable via BB_TARGETS_DIR. Previously pointed at
+// ~/targets, which split the loop off from recon output and the sibling predictor.
+const TARGETS_DIR = process.env.BB_TARGETS_DIR || join(BUGBOUNTY_DIR, 'targets');
 
 // ─── State Machine ────────────────────────────────────────────────────────────
 
@@ -51,9 +55,11 @@ const DEFAULT_CONFIG = {
   stopOnCritical: true,       // stop loop on Critical finding
   stopOnHigh: false,          // stop loop on High finding (continue otherwise)
 
-  // Model routing
+  // Model routing — matches the master protocol: DeepSeek (volume/recon) →
+  // Codex (primary hunting) → Claude (validation). The Conductor's runner reads
+  // these fields to route each stage to the right harness.
   reconModel: 'deepseek',
-  huntModel: 'claude',
+  huntModel: 'codex',
   validateModel: 'claude',
 };
 
@@ -146,6 +152,49 @@ function parseSurfaceMarkdown(md) {
   return surfaces.length > 0 ? surfaces : [
     { name: 'default', exhausted: false, attempts: 0, approaches: [] }
   ];
+}
+
+// ─── KB Hint (critical-report corpus) ─────────────────────────────────────────
+
+const KB_CLASS_PATH = join(homedir(), '.bugbounty', 'targets/_shared/knowledge/critical-reports/patterns.json');
+
+/**
+ * Match a surface name to the KB class that pays for it (992 critical reports).
+ * Returns null when the KB is absent or no class matches — never blocks the loop.
+ */
+async function kbClassHint(surfaceName) {
+  try {
+    const kb = JSON.parse(await readFile(KB_CLASS_PATH, 'utf-8'));
+    const s = surfaceName.toLowerCase();
+    const map = [
+      [/auth|login|sso|saml|oauth|reset|password|otp|mfa|session|token|identity/, 'Account Takeover'],
+      [/graphql/, 'GraphQL'],
+      [/api|endpoint|rest|rpc/, 'IDOR / Access Control'],
+      [/injection|query|search|sql|nosql/, 'SQL Injection'],
+      [/upload|file|attachment/, 'File Upload'],
+      [/render|template|mail|email|report/, 'SSTI'],
+      [/xss|markup|html/, 'XSS'],
+      [/ssrf|fetch|proxy|callback|webhook|url/, 'SSRF'],
+      [/idor|access|permission|role|tenant|isolation/, 'IDOR / Access Control'],
+      [/deser|serial|rce|exec|command|build|ci|cd/, 'RCE'],
+      [/xml|xxe/, 'XXE'],
+      [/csrf/, 'CSRF'],
+      [/logic|payment|price|order|checkout|refund/, 'Business Logic'],
+      [/race|concurren|toctou/, 'Race Condition'],
+    ];
+    const match = map.find(([re]) => re.test(s));
+    if (!match) return null;
+    const cls = kb.classes[match[1]];
+    if (!cls) return null;
+    // Filter non-commercial noise teams (DoD, CTF, npm-ecosystem) — they skew "pays at"
+    const NOISE = /deptofdefense|dod|ctf|npm-ecosystem|nibble/i;
+    const teams = (cls.topTeams || [])
+      .filter(([t]) => !NOISE.test(t))
+      .slice(0, 3).map(([t, c]) => `${t}:${c}`).join(' ');
+    return `KB: ${match[1]} — ${cls.count} criticals in corpus${teams ? ` (pays at ${teams})` : ''}`;
+  } catch {
+    return null; // KB not built yet — hint is optional
+  }
 }
 
 // ─── Surface Selection (Anti-Convergence) ─────────────────────────────────────
@@ -254,6 +303,24 @@ function checkWinCondition(state) {
 async function tick(state) {
   const now = Date.now();
 
+  // ── Real time accounting ──────────────────────────────────────────────────
+  // The loop is driven by an agent calling tick() between hunt steps. Accumulate
+  // wall-clock time since the previous tick into the total budget and into the
+  // surface currently being worked. Without this, totalTimeSpent stays 0 and the
+  // time-budget / time-floor win conditions can never fire.
+  if (state._lastTickAt) {
+    const deltaMin = (now - new Date(state._lastTickAt).getTime()) / 60000;
+    // Ignore gaps > 24h (session resumed a day later — not real hunt time).
+    if (deltaMin > 0 && deltaMin < 24 * 60) {
+      state.totalTimeSpent = Math.round(((state.totalTimeSpent || 0) + deltaMin) * 10) / 10;
+      if (state.currentSurface) {
+        const surf = state.surfaces.find(s => s.name === state.currentSurface);
+        if (surf) surf.timeSpent = Math.round(((surf.timeSpent || 0) + deltaMin) * 10) / 10;
+      }
+    }
+  }
+  state._lastTickAt = new Date(now).toISOString();
+
   switch (state.phase) {
     case 'init': {
       console.log(`\n🎯 Starting autonomous hunt: ${state.target}`);
@@ -281,6 +348,8 @@ async function tick(state) {
       console.log(`\n🔍 Selected surface: ${surface.name}`);
       console.log(`   Approach: ${state.currentApproach}`);
       console.log(`   Attempt #${surface.attempts}`);
+      const kbHint = await kbClassHint(surface.name);
+      if (kbHint) console.log(`   📊 ${kbHint}`);
 
       state.phase = 'hunt';
       break;
@@ -331,8 +400,9 @@ async function tick(state) {
     case 'record': {
       const surface = state.surfaces.find(s => s.name === state.currentSurface);
 
-      // Mark surface exhausted if no finding after time floor
-      const timeOnSurface = state.totalTimeSpent || 0;
+      // Mark surface exhausted if no finding after the per-surface time floor.
+      // Use the surface's own accumulated time, not the global total.
+      const timeOnSurface = surface?.timeSpent || 0;
       if (state.findings.filter(f => f.surface === state.currentSurface).length === 0
           && timeOnSurface >= state.config.timeFloorPerSurface) {
         if (surface) surface.exhausted = true;
@@ -486,6 +556,10 @@ async function main() {
         console.log(`   Phase: ${state.phase}`);
         console.log(`   Current surface: ${state.currentSurface || 'none'}`);
         console.log(`   Approach: ${state.currentApproach || 'none'}`);
+        if (state.currentSurface) {
+          const kbHint = await kbClassHint(state.currentSurface);
+          if (kbHint) console.log(`   📊 ${kbHint}`);
+        }
         console.log(`   Findings: ${state.findings.length}`);
         console.log(`   Failures: ${state.failures.length} (${state.consecutiveFailures} consecutive)`);
         console.log(`   Surfaces exhausted: ${state.surfaces.filter(s => s.exhausted).length}/${state.surfaces.length}`);
@@ -543,9 +617,21 @@ State persisted to: ~/.bugbounty/loop/state.json
   }
 }
 
-main().catch(err => {
-  console.error('Fatal:', err.message);
-  process.exit(1);
-});
+// Run the CLI only when invoked directly (node hunt-loop.js ...), NOT when the
+// Conductor imports this module for its exported functions. Without this guard,
+// `import` would trigger main() and print the help text as a side-effect.
+const invokedDirectly = process.argv[1] &&
+  fileURLToPath(import.meta.url) === process.argv[1];
+if (invokedDirectly) {
+  main().catch(err => {
+    console.error('Fatal:', err.message);
+    process.exit(1);
+  });
+}
 
-export { tick, recordFinding, recordFailure, enterFocusedWeirdness, loadState, loadSurfaces, selectNextSurface };
+export {
+  tick, recordFinding, recordFailure, enterFocusedWeirdness,
+  loadState, saveState, createInitialState,
+  loadSurfaces, selectNextSurface, generateApproach, kbClassHint,
+  checkWinCondition, DEFAULT_CONFIG,
+};

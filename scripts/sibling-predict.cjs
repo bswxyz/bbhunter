@@ -45,28 +45,6 @@ function findType(query) {
   return null;
 }
 
-// ─── Data loading ───────────────────────────────────────────────────────────
-
-function loadCorpus() {
-  // Try v2 patterns first
-  const patternsPath = path.join(KB_BASE, 'all-reports', 'patterns-v2.json');
-  if (fs.existsSync(patternsPath)) {
-    const p = JSON.parse(fs.readFileSync(patternsPath, 'utf-8'));
-    return { source: 'patterns-v2', data: p };
-  }
-
-  // Fall back to critical raw corpus
-  const rawPath = path.join(KB_BASE, 'critical-reports', 'raw-corpus.jsonl');
-  if (!fs.existsSync(rawPath)) return null;
-
-  const raw = fs.readFileSync(rawPath, 'utf-8').trim().split('\n').filter(Boolean).map(JSON.parse);
-
-  // Classify on the fly
-  const { classify, detectTech, detectChains } = require('./mine-patterns-v2.cjs'); // won't work, inline instead
-
-  return { source: 'critical-raw', data: raw };
-}
-
 // ─── Classification (inline — same signals as mine-patterns-v2) ─────────────
 
 const CLASSIFIER = [
